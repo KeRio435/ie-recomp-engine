@@ -1,26 +1,131 @@
-# The interface's Polish (pause menu, first run): English<TAB>Polish.
-# Made by tools/ui_lang.py update, translated by hand; see the tool's help for the format.
-# Keep the %d, %s... of the English, in the same order. An empty Polish column = to translate.
+# language: Polski
+# authors: KeRio435
+# A community language of the pause menu: English<TAB>translation, one text per line.
+# Never change the English. Keep its %d, %s... in the same order. Nothing after the tab = still to
+# translate, shown in English. How to help: docs/development/ADDING_A_LANGUAGE.md
+Type	Typ
+Continue	Kontynuuj
+Next	Dalej
+Next to the ball	Obok piłki
+Away from the ball	Z dala od piłki
+Pass	Podaj
+Shoot	Strzelaj
+Go for the ball	Ruszaj po piłkę
+Switch player	Zmień gracza
+Back to the match	Powrót do meczu
+Replay	Powtórka
+Left	Lewo
+Right	Prawo
+Story mode	Tryb fabularny
+In a match	W meczu
+Title screen	Ekran tytułowy
+Watching a cutscene	Oglądanie scenki przerywnikowej
 New game	Nowa gra
+Story finished	Fabuła ukończona
 Chapter %d	Rozdział %d
-Team level %d · %d players	Poziom drużyny %d · %d graczy
+Team level %d · %d players	Poziom drużyny %d · gracze: %d
 Paused	Wstrzymane
+ — Online	— Online
 Could not save the screenshot	Nie udało się zapisać zrzutu ekranu
-Screenshot: 	Zrzut ekranu : 
-Screenshots: 	Zrzuty ekranu : 
+Screenshot: 	Zrzut ekranu: 
  (empty)	 (puste)
- [<< rewinding]	 [<< przewijanie wstecz]
+ [<< rewinding]	 [<< cofanie]
  [>> fast forward]	 [>> przewijanie do przodu]
  [A turbo]	 [Turbo]
+ [benchmark]	[test wydajności]
+Bottom screen	Dolny ekran
+Top screen	Górny ekran
+Watching a match %d – %d	Oglądanie meczu %d – %d
+Match %d – %d	Mecz %d – %d
+Channel %d · %d nearby	Kanał %d · %d w pobliżu
+%d ms	%d ms
+In the queue: %d of %d	W kolejce: %d z %d
+In the queue	W kolejce
+Connecting…	Łączenie…
+Connection lost	Utracono połączenie
+You can see this sanction and appeal it in the launcher, under Settings › Account.	Możesz sprawdzić tę sankcję i złożyć odwołanie w launcherze, w sekcji Ustawienia › Konto.
+Message not sent	Wiadomość nie została wysłana
+The chat filter blocked it. After 5 blocked messages in 10 minutes, the chat is muted for a while.	Filtr czatu zablokował tę wiadomość. Po 5 zablokowanych wiadomościach w ciągu 10 minut czat zostaje na chwilę wyciszony.
+Links and invitations to other apps are not allowed in the chat. After 5 blocked messages in 10 minutes, the chat is muted for a while.	W czacie nie wolno umieszczać linków ani zaproszeń do innych aplikacji. Po zablokowaniu 5 wiadomości w ciągu 10 minut czat zostanie na chwilę wyciszony.
+Chat muted	Czat wyciszony
+This mute has no end date: your messages are not sent.	To wyciszenie nie ma daty zakończenia: twoje wiadomości nie są wysyłane.
+%d days	%d dni
+%d h %02d min	%d godz %02d min
+%d min	%d min
+You can write again in %s.	Możesz ponownie napisać w %s.
+Your messages are not sent for now.	Twoje wiadomości nie są na razie wysyłane.
+Slow down	Zwolnij
+Wait a few seconds before sending another message.	Przed wysłaniem kolejnej wiadomości odczekaj kilka sekund.
+Chat unavailable	Czat jest niedostępny
+Global and private chat are closed to players under 16. Party and club chat stay open.	Czat globalny i prywatny są niedostępne dla graczy poniżej 16 roku życia. Czat w grupie i klubie pozostają dostępne.
+Local	Lokalny
+Right here	Właśnie tutaj
+Close by	W pobliżu
+Further away	W dal
+just now	teraz
+%d min ago	%d min temu
+%d h ago	%d godz temu
+Channel %d	Kanał %d
+Player	Gracz
+Busy	Zajęty
+PLAYERS HERE · %d	GRACZE TUTAJ · %d
+A friend	Znajomy
+Offline	Offline
+Here, on your map	Tutaj, na twojej mapie
+Online · channel %d	Online · kanał %d
+Online	Online
+Online save	Zapis online
+no save file	brak pliku zapisu
+sent to the server	wysłane na serwer
+being sent…	jest wysyłane…
+not sent yet, the launcher tries again	nie wysłano jeszcze, launcher próbuje ponownie
+saved by the game, the launcher sends it	zapisane przez grę, launcher wysyła je
+sent each time the game saves	wysyłane przy każdym zapisaniu gry
+players	gracze
+chat	czat
+friends	znajomi
+close	zamknij
+Game saved: your progress goes to the server.	Gra została zapisana: twoje postępy zostaną przesłane na serwer.
+A friend is online.	Znajomy jest online.
+%s is online.	%s jest online.
+Say something…	Powiedz coś…
+Entering the world	Wkroczenie w świat
+Your online save is loading: you will be where you last saved.	Trwa wczytywanie twojego stanu gry online: pojawisz się w miejscu, w którym ostatnio zapisałeś grę.
+ONLINE	ONLINE
+Saved	Zapisano
+Automatic save: every %d min and when you quit	Automatyczne zapisywanie: co %d min i kiedy wyjdziesz
+REPLAY	POWTÓRKA
+Press %s to watch it again	Naciśnij %s żeby obejrzeć to jeszcze raz
+GOAL!	GOL!
 Achievements	Osiągnięcia
+Match	Mecz
+Speedrun	Speedrun
+Hold L + R + Select for one second during play to start a new run.	Przytrzymaj L + R + Select na jedną sekundę w trakcie rozgrywki, aby rozpocząć nowy bieg.
+Could not erase slot 	Nie udało się usunąć slotu 
 Press 	Naciśnij 
  to resume	 aby wznowić
+Mouse: drag to turn, right-drag to pan, wheel to move (Shift: zoom)	Mysz: przeciągnij, aby obrócić; przeciągnij prawym przyciskiem, aby przesuwać widok; kółkiem myszy, aby poruszać się (Shift: powiększanie)
+Keys: W A S D turn, R F move, Q E tilt, arrows pan, Page Up / Page Down zoom	Klawisze: W A S D obrót, R F ruch, Q E pochylenie, strzałki przesuwanie widoku, Page Up / Page Down – powiększanie/pomniejszanie
+Gamepad: sticks turn and pan, triggers move, LB / RB zoom, A save, Y reset, X panel, B back	Kontroler: drążki obrót i przesuwanie widoku, spusty poruszanie się, LB / RB powiększanie, A zapis, Y reset, X panel, B powrót
+Enter: save · Backspace: reset · H: hide the panel · B: touch screen · Esc: back	Enter: zapisz · Backspace: zresetuj · H: ukryj panel · B: ekran dotykowy · Esc: wstecz
+Photo saved in the screenshots folder	Zdjęcie zapisane w folderze screenshots
+Could not save the photo	Nie udało się zapisać zdjęcia
+Photo mode: no 3D scene on screen right now Tryb zdjęć: obecnie na ekranie nie wyświetla się scena 3D
+Not online	Nie jest online
+Needs rewind (General page)	Wymaga przewinięcia do tyłu (strona ogólna)
+No goal yet in this match	W tym meczu nie padła jeszcze żadna bramka
+This goal is too far back to watch again	Ta bramka padła zbyt daleko z tyłu, żeby obejrzeć ją jeszcze raz
+The replay cannot start now	W tej chwili nie można uruchomić powtórki
+Speed	Prędkość
+Space: pause · Up / Down or + / -: speed · C: free camera · Esc: back to the match	Spacja: pauza · Strzałki w górę/w dół lub + / -: prędkość · C: swobodne sterowanie kamerą · Esc: powrót do meczu
+Rewind: nothing more to go back	Cofanie: nie ma już do czego wracać
 Choose the dump...	Wybierz zrzut...
 Quit	Wyjdź
-To play, choose the dump of your cartridge of 	Aby zagrać, wybierz zawartość kartridża z 
- (.nds file, code 	 (pliku .nds, code 
-It is only used now, to create the game data package (about 	Obecnie służy wyłącznie do tworzenia pakietu danych gry (około 
- MB) in the game's folder. After that, the game no longer needs the dump.	 MB) w folderze gry. Po tej operacji gra nie potrzebuje już tego pliku.
+To play, choose the dump of your cartridge of 	Aby zagrać, wybierz zrzut swojego kartridża 
+ or 	 lub 
+ (.nds file, code 	 (plik .nds, kod 
+It is only used now, to create the game data package (about 	Jest używany tylko teraz, do utworzenia pakietu danych gry (około 
+ MB) in the game's folder. After that, the game no longer needs the dump.	 MB) w folderze gry. Potem gra nie potrzebuje już zrzutu.
 Nintendo DS dump (*.nds)	Zrzut Nintendo DS (*.nds)
 All files	Wszystkie pliki
 First run	Pierwsze uruchomienie
@@ -30,31 +135,39 @@ Could not open the file chooser (	Nie udało się otworzyć okna wyboru plików 
 Drag the .nds file onto the game's executable.	Przeciągnij plik .nds na plik wykonywalny gry.
 Preparing the game data	Przygotowanie danych gry
 (only the first time)	(tylko za pierwszym razem)
-Rewind: nothing more to go back	Przewijanie do tyłu: nie ma już do czego wracać
+The game data cannot be read:	Nie można odczytać danych gry:
+Delete this file and start the game again to make it again from your dump, or reinstall the game from the launcher.	Usuń ten plik i uruchom ponownie grę, aby odtworzyć ją na podstawie zrzutu, lub zainstaluj ponownie grę za pomocą launchera.
 an option without an id or choices	opcja bez identyfikatora ani wariantów
-: a choice without an id	 : wybór bez identyfikatora
-not in mods/ (a folder or a .zip)	nie jest w katalogu mods/ (folder lub plik .zip)
-the name cannot have a comma	w nazwie nie może występować przecinek
-the mod is for another game (	Ten mod jest przeznaczony do innej gry (
- (options ignored)	 (opcje zignorowane)
- and 	 i 
- replace the same file (keep only one)	 zastąpić ten sam plik (zachować tylko jeden)
+: a choice without an id	: wybór bez identyfikatora
  is not in the game (ignored)	 nie występuje w grze (zignorowane)
  is not a valid BPS patch	 nie jest prawidłowym patchem BPS
-: the patch is for another version of that file	 : ten patch dotyczy innej wersji tego pliku
+: the patch is for another version of that file	: ten patch dotyczy innej wersji tego pliku
  is larger than 256 MiB	 jest większy niż 256 MiB
  is empty	 jest pusty
-could not read 	nie mógł przeczytać 
-: the copy protection overlay cannot be replaced	 : zabezpieczenie przed kopiowaniem nakładki nie można zamienić
-: the game has no overlay 	 : gra nie ma nakładki 
+could not read 	nie udało się odczytać 
+: expected overlays/ovNNN.bin (ignored)	: oczekiwane pliki overlays/ovNNN.bin (zignorowane)
+: the copy protection overlay cannot be replaced	: nakładki zabezpieczenia przed kopiowaniem nie można zastąpić
+: the game has no overlay 	: gra nie ma nakładki 
 the patch is empty	patch jest pusty
  is much larger than the original (	 jest znacznie większy niż oryginał (
- bytes, the original has 	 bajtów, w oryginale jest 
- changes the game's code at 	 modyfikuje kod gry w pliku 
- (only the overlays' data can change)	 (można zmieniać tylko i wyłącznie dane nakładek)
-the mod changes nothing	ta modyfikacja niczego nie zmienia
+ bytes, the original has 	 bajtów, oryginał ma 
+ changes the game's code at 	 zmienia kod gry pod adresem 
+ (only the overlays' data can change)	 (zmieniać się mogą tylko dane nakładek)
+not in mods/ (a folder or a .zip)	nie jest w katalogu mods/ (folder lub plik .zip)
+the name cannot have a comma	w nazwie nie może występować przecinek
+mod.ini is missing	brakuje pliku mod.ini
+the mod is for another game (	mod jest przeznaczony do innej gry (
+ (options ignored)	 (opcje zignorowane)
+a mod with code (mod.json) must be a folder, not a .zip	 mod zawierający kod (mod.json) musi być folderem, a nie plikiem .zip
+the mod's library is missing: brakuje biblioteki modu:	
+ and 	 i 
+ replace the same file (keep only one)	 zastępują ten sam plik (zostaw tylko jeden)
+ is not a music/<track>.wav file (ignored)	 nie jest plikiem music/<utwór>.wav (zignorowano)
+ is outside files/, overlays/, hd/ and music/ (ignored)	 znajduje się poza katalogami files/, overlays/, hd/ i music/ (zignorowano)
+the mod changes nothing	mod niczego nie zmienia
+could not read the mod (is the settings file in UTF-8?): 	nie udało się odczytać moda (czy plik ustawień jest zapisany w UTF-8?): 
  is also in 	 znajduje się również w 
-; this mod's wins	; ten mod wygrywa
+; this mod's wins	; pierwszeństwo ma plik z tego moda
 overlay 	nakładka 
 could not open	nie udało się otworzyć
 not a valid BPS patch	nieprawidłowy patch BPS
@@ -65,85 +178,30 @@ could not read the folder (	nie udało się odczytać folderu (
 could not open the file	nie udało się otworzyć pliku
 not a valid .zip	nieprawidłowy plik .zip
 unsupported .zip format (zip64) or damaged file	nieobsługiwany format .zip (zip64) lub uszkodzony plik
+the .zip is damaged (	plik .zip jest uszkodzony (
 the .zip is damaged	plik .zip jest uszkodzony
 the .zip has a password (	plik .zip jest zabezpieczony hasłem (
-the .zip is damaged (	plik .zip jest uszkodzony (
  is damaged in the .zip	 jest uszkodzony w pliku .zip
-: unsupported .zip compression (use "Deflate" or none)	 : nieobsługiwany format kompresji .zip (użyj Deflate lub nie stosuj kompresji)
+: unsupported .zip compression (use "Deflate" or none)	: nieobsługiwana kompresja .zip (użyj „Deflate” lub żadnej)
  is damaged in the .zip (CRC)	 jest uszkodzony w pliku .zip (CRC)
-Error saving slot 	Błąd podczas zapisywania slotu 
- saved	 zapisano
- empty	 pusty
-: damaged file	 : uszkodzony plik
-: from another build of the game	 : z innej wersji gry
- loaded	 załadowany
+Error saving slot 	Błąd zapisu slotu 
+Back where you left off	Z powrotem tam, gdzie gra została przerwana
 Damaged file	Uszkodzony plik
-From another build of the game or with other mods	Z innej wersji gry lub z innymi modami
+From another version of the game	Z innej wersji gry
 %Y-%m-%d %H:%M:%S	%d/%m/%Y %H:%M:%S
 Could not create 	Nie udało się utworzyć 
 . Put the game in a folder you can write to.	. Umieść grę w folderze, do którego masz uprawnienia do zapisu.
 Could not write 	Nie udało się zapisać 
  (is the disk full?).	 (czy dysk jest pełny?).
-This file is not a known dump of 	Ten plik nie jest znanym zrzutem z 
+This file is not a known dump of 	Ten plik nie jest znanym zrzutem gry 
 \nExpected: 	\nOczekiwane: 
-\n\nDump your cartridge without modifications.	\n\nZrzuć swój kartridż bez wprowadzania żadnych zmian.
+\n\nDump your cartridge without modifications.	\n\nZrób zrzut swojego kartridża bez żadnych modyfikacji.
 This dump is a modified version (	Ten zrzut jest zmodyfikowaną wersją (
-) that is not supported yet.\n\nUse the dump of the original cartridge, without modifications.	) ta funkcja nie jest jeszcze obsługiwana.\n\nNależy użyć zrzutu z oryginalnego kartridża, bez żadnych modyfikacji.
+) that is not supported yet.\n\nUse the dump of the original cartridge, without modifications.	), która nie jest jeszcze obsługiwana.\n\nUżyj zrzutu oryginalnego kartridża, bez żadnych modyfikacji.
 Could not read 	Nie udało się odczytać 
-Off	Wyłączone
-Keyboard	Klawiatura
-Controller	Kontroler
-Press a key	Naciśnij klawisz
+Win:	Zwycięstwa:
+The end	Koniec
 Cancel	Anuluj
-SETTINGS	USTAWIENIA
-Controls	Sterowanie
-Window size	Rozmiar okna
-Fullscreen	Pełny ekran
-3D resolution	Rozdzielczość 3D
-In use: 	W użyciu: 
-Fast-forward speed	Prędkość przewijania do przodu
-Rewind	Przewijanie do tyłu
-Restore	Przywróć
-Resume	Wznów
-Go back to the title screen? Progress since the last save will be lost.	Wrócić do ekranu tytułowego? Postępy od ostatniego zapisania zostaną utracone.
-Close the game? Progress since the last save will be lost.	Zamknąć grę? Postępy od ostatniego zapisu zostaną utracone.
-Empty	Puste
-Save	Zapisz
-Load	Wczytaj
-Replace	Zamień
-No achievements found (achievements/achievements.json next to the game).	Nie znaleziono osiągnięć (plik achievements/achievements.json znajdujący się w folderze gry).
-Start	Start
-A	A
-B	B
-X	X
-Y	Y
-L	L
-R	R
-Select	Select
-Up	Góra
-Down	Dół
-Left	Lewo
-Right	Prawo
-Pause menu	Menu pauzy
-Fast-forward (hold)	Przewijanie do przodu (przytrzymaj)
-Fast-forward (toggle)	Przewijanie do przodu (przełącz)
-Auto-A (hold)	Auto-A (przytrzymaj)
-Auto-A (toggle)	Auto-A (przełącz)
-Screenshot	Zrzut ekranu
-Report a problem	Zgłoś problem
-Save savestate	Zapisz stan gry
-Load savestate	Wczytaj stan gry
-Previous slot	Poprzedni slot
-Next slot	Następny slot
-Rewind (hold)	Przewijanie do tyłu (przytrzymaj)
-Pause	Pauza
-could not read the mod (is the settings file in UTF-8?): 	nie udało się odczytać pliku modyfikacji (czy plik ustawień jest w formacie UTF-8?): 
-Story finished	Fabuła ukończona
-Story mode	Tryb fabularny
-In a match	W meczu
-Title screen	Ekran tytułowy
-Watching a cutscene	Oglądanie scenki przerywnikowej
- or 	 lub 
 Enter	Enter
 Esc	Esc
 Space	Spacja
@@ -160,189 +218,1253 @@ Page Up	Page Up
 Page Down	Page Down
 Caps Lock	Caps Lock
 Num 	Num 
-click	klik
-SCREENS	EKRANY
-Display mode	Tryb wyświetlania
-Window	Okno
-Full screen	Pełny ekran
-Screen layout	Układ ekranu
-PICTURE	OBRAZ
-Sharp	Ostry
-GRAPHICS CARD	KARTA GRAFICZNA
-SOUND	DŹWIĘK
-Press a key…	Naciśnij klawisz…
-DEVICE	URZĄDZENIE
-No controller connected	Nie podłączono kontrolera
-Controller detected: 	Wykryto kontroler: 
-Device to set up	Urządzenie do skonfigurowania
-DS BUTTONS	PRZYCISKI DS
-SHORTCUTS	SKRÓTY
-Click an input to change it, + to add one. Right click, Delete or the controller's X removes the chosen one.	Kliknij pole, aby je zmienić, a przycisk +, aby dodać nowe. Kliknięcie prawym przyciskiem myszy, polecenie Usuń lub przycisk X na kontrolerze powoduje usunięcie wybranego pola.
-PORT FEATURES	CECHY PORTU
-Rewind length	Długość przewijania do tyłu
-INTERFACE	INTERFEJS
-Achievement notifications	Powiadomienia o osiągnięciach
-OPTIONS	OPCJE
-MODS IN USE	AKTYWNE MODY
-Options	Opcje
-%d options	%d opcje
-No mod in use has options. Mods are added and turned on in the launcher.	Żaden z używanych modów nie posiada opcji. Mody dodaje się i włącza w launcherze.
-Nothing saved here yet	Nie zapisano tu jeszcze niczego
-A savestate keeps the game exactly as it is. It does not replace the game's own save.	Plik zapisu stanu gry zachowuje grę dokładnie w obecnym stanie. Nie zastępuje on własnego zapisu gry.
-During the game: 	W trakcie gry: 
-saves	zapisy
-loads (the yellow slot).	wczytywanie (żółty slot).
-Replace the savestate in slot %d?	Zamień zapis stanu gry w slocie %d ?
-Savestates	Zapisy stanu gry
-Display	Wyświetlacz
-Sound	Dźwięk
-General	Ogólne
-Come back to this exact moment later	Wróć później do tego momentu
-Everything applies right away	Wszystko zaczyna obowiązywać od razu
-The game's volume	Głośność gry
-The DS buttons and the port's shortcuts	Przyciski konsoli DS i skróty portu
-Settings of the mods in use	Ustawienia używanych modów
-Press a button or move a stick	Naciśnij przycisk lub porusz drążkiem
-Choose	Wybierz
-Change	Zmień
-Back	Powrót
-Pages	Strony
-Could not write the settings file	Nie udało się zapisać pliku ustawień
-Saved automatically	Zapisano automatycznie
-GAME	GRA
-Restart	Restart
-Quit the game	Wyjdź z gry
-Back to mods	Powrót do modów
-Restore this page	Przywróć tę stronę
-Put this page's settings back to their defaults?	Czy chcesz przywrócić domyślne ustawienia tej strony?
-/ %d unlocked	/ %d odblokowane
-Secret achievement	Tajne osiągnięcie
-Keep playing to find out.	Graj dalej, żeby się dowiedzieć.
-ACHIEVEMENT UNLOCKED	OSIĄGNIĘCIE ODBLOKOWANE
-mod.ini is missing	brakuje pliku mod.ini
-1 option	1 opcja
-Off (DS)	Wyłączone (DS)
-Linear	Liniowe
-Cubic	Kubiczne
- is not a music/<track>.wav file (ignored)	 nie jest plikiem muzycznym/<track>.wav (zignorowano)
- is outside files/, overlays/, hd/ and music/ (ignored)	 znajduje się poza katalogami files/, overlays/, hd/ i music/ (zignorowano)
-Savestate %d	Stan zapisu %d
-Port features and notifications	Funkcje portu i powiadomienia
-Swap the screens	Zamień ekrany
-Small screen	Mały ekran
-Small screen size	Rozmiar małego ekranu
-Stacked (DS)	Stos (DS)
-Side by side	Obok siebie
-Single screen	Pojedynczy ekran
-Hybrid	Hybrydowy
-Cross	Krzyż
-Circle	Okrąg
+click	kliknięcie
+Cross	Krzyżyk
+Circle	Kółko
 Square	Kwadrat
 Triangle	Trójkąt
-D-pad 	Krzyżak kierunkowy
+D-pad 	D-pad 
  was on 	 był na 
-: removed there.	 : zostało tam usunięte.
-: it gets 	 : staje się 
-Button icons	Ikony przycisków
+: removed there.	: usunięto stamtąd.
+: it gets 	: robi się 
 Auto	Auto
-Volume	Głośność
-Mute	Wycisz
-Mute in the background	Wycisz w tle
-Keys by their place	Klucze według miejsca
-TOUCH SCREEN	EKRAN DOTYKOWY
-Stylus cursor	Kursor rysika
-Right stick	Prawy drążek
-Left stick	Lewy drążek
-Cursor speed	Prędkość kursora
-Cursor acceleration	Przyspieszenie kursora
-Touch: the stylus stays down at the cursor while held; moving the cursor meanwhile draws a line (passes, runs, shots in a match). Tap: a short touch at the cursor.	Dotknięcie: rysik pozostaje przyciśnięty w miejscu kursora tak długo, jak długo jest przytrzymywany; przesuwanie kursora w tym czasie powoduje narysowanie linii (podania, biegu, strzału w meczu). Stuknięcie: krótkie dotknięcie w miejscu kursora.
-Touch and Tap act at the controller's cursor; the mouse's left button is the stylus too.	Dotknięcie i Stuknięcie działają na kursorze kontrolera; lewy przycisk myszy pełni również rolę rysika.
-Mods	Mody
-Touch (hold)	Dotknij (przytrzymaj)
-Tap	Stuknij
-Could not erase slot 	Nie udało się skasować slotu 
-Erase this savestate	Usuń ten zapis stanu gry
-Load the savestate in slot %d? Where you are now in the game is lost unless you saved it.	Czy chcesz wczytać stan gry z miejsca %d? Twoja aktualna pozycja w grze zostanie utracona, chyba że ją zapisałeś.
-Erase the savestate in slot %d? This cannot be undone. The game's own save is not touched.	Czy chcesz usunąć zapis stanu gry z miejsca %d? Nie można cofnąć tej czynności. Nie ma to wpływu na własny zapis gry.
-Erase	Usuń
-Language	Język
-DS original	Oryginalny DS
-Play in a window or on the whole screen (F11 switches during the game).	Graj w trybie okienkowym lub na całym ekranie (klawisz F11 pozwala przełączać tryby w trakcie gry).
-The top and bottom screens trade places (F4 during the game).	Górny i dolny ekran zamieniają się miejscami (klawisz F4 w trakcie gry).
-Its height, as a share of the window's height.	Jego wysokość jako ułamek wysokości okna.
-Side of the small screens	Obok małe ekrany
-In Hybrid, the side of the window where the two small screens go.	W modelu Hybrydowym strona okna, w której znajdują się dwa małe ekrany.
-The window's size in multiples of the DS screens: ×2 is twice their size.	Rozmiar okna wyrażony jako wielokrotność rozmiarów ekranów DS: ×2 oznacza, że jest ono dwa razy większe.
-Pixel-perfect scaling	Skalowanie z zachowaniem dokładności co do piksela
-Enlarges only by whole multiples so every pixel has the same size; black bands fill the rest.	Powiększa wyłącznie o całkowite wielokrotności, dzięki czemu każdy piksel ma ten sam rozmiar; pozostałą przestrzeń wypełniają czarne pasy.
-How detailed the 3D is. DS original draws it at the DS's own size, 256 × 192 per screen; every other choice is that size times the small number. Auto picks, while you play, the highest one your processor keeps at full speed (up to ×8). Above 1024 × 768 it needs a processor with several cores.	Jak szczegółowa jest grafika 3D. Oryginalna wersja na DS wyświetla ją w rozdzielczości charakterystycznej dla tej konsoli, czyli 256 × 192 na ekran; każda inna opcja to ta rozdzielczość pomnożona przez niewielką liczbę. Opcja Auto wybiera podczas gry najwyższą rozdzielczość, przy której procesor zachowuje pełną prędkość (do ×8). Przy rozdzielczości powyżej 1024 × 768 potrzebny jest procesor z kilkoma rdzeniami.
-Screen filter	Filtr ekranu
-Not used while Upscaling (FSR 1) is on.	Nie jest używane, gdy włączona jest funkcja skalowania (FSR 1).
-How the picture is enlarged: Pixels keeps hard square pixels, Soft blurs them slightly, Sharp keeps them crisp and even at any size, LCD adds the DS screen's grid.	Jak obraz jest powiększany: opcja Piksele zachowuje ostre, kwadratowe piksele, opcja Miękkie lekko je rozmywa, opcja Ostre zapewnia ich ostrość i równomierność przy dowolnym rozmiarze, a opcja LCD dodaje siatkę ekranu DS.
-Pixels	Piksele
-Soft	Miękkie
-3D at 60 fps	3D w 60 fps
-Adds in-between frames so the 3D moves at 60 frames per second instead of 30, one frame later. Needs a 3D resolution above DS original.	Dodaje klatki pośrednie, dzięki czemu obraz 3D wyświetla się z prędkością 60 klatek na sekundę zamiast 30, z opóźnieniem o jedną klatkę. Wymaga rozdzielczości 3D wyższej niż w oryginalnej wersji na DS.
-Texture smoothing	Wygładzanie tekstur
-Blends the pixels of the pictures on the 3D, which the DS did not do. Needs a 3D resolution above DS original.	Łączy piksele obrazów w trybie 3D, czego nie robiła konsola DS. Wymaga rozdzielczości 3D wyższej niż w oryginalnej wersji na DS.
-How the game shows its picture through your graphics card; Auto picks Direct3D 12 or Vulkan when it can. Used when the game starts.	Sposób, w jaki gra wyświetla obraz za pośrednictwem karty graficznej; w miarę możliwości automatycznie wybiera Direct3D 12 lub Vulkan. Używane podczas uruchamiania gry.
-Renderer	Renderer
-Needs Direct3D 12 or Vulkan: choose one in Renderer, then start the game again.	Wymagana jest obsługa Direct3D 12 lub Vulkan: wybierz jedną z tych opcji w sekcji Renderer, a następnie uruchom grę ponownie.
-Edge smoothing (anti-aliasing)	Wygładzanie krawędzi (anti-aliasing)
-Removes jagged edges. SMAA is sharper, FXAA is lighter on the GPU.	Usuwa postrzępione krawędzie. Algorytm SMAA zapewnia większą ostrość, natomiast FXAA mniej obciąża procesor graficzny.
-Upscaling (FSR 1)	Skalowanie obrazu (FSR 1)
-AMD FSR 1: upscales a lower resolution to your window; faster, slightly softer.	AMD FSR 1: skalowanie obrazu o niższej rozdzielczości do rozmiarów okna; szybsze, nieco mniej ostre.
-The sound is muted.	Dźwięk jest wyciszony.
-The game's volume, from 0 (silent) to 100.	Poziom głośności w grze, od 0 (cisza) do 100.
-No sound at all; the volume stays as it is.	Nie słychać żadnego dźwięku; głośność pozostaje bez zmian.
-No sound while another window is active.	Brak dźwięku, gdy aktywne jest inne okno.
-Sound smoothing	Wygładzanie dźwięku
-Off sounds like the DS; Linear and Cubic soften the hiss of high-pitched instruments, which the DS did not do.	Ustawienie Wyłączone przypomina działanie trybu DS; tryby Liniowy i Kubiczny łagodzą szumy instrumentów o wysokich tonach, czego tryb DS nie robił.
-The buttons shown in the menus: the same choice as in the launcher's Settings.	Przyciski wyświetlane w menu: te same opcje, co w ustawieniach launchera.
-On: a key keeps its place whatever the keyboard layout (W A S D are Z Q S D on AZERTY). Off: the letter printed on it.	Włączone: klawisz zachowuje swoje położenie niezależnie od układu klawiatury (klawisze W, A, S, D odpowiadają klawiszom Z, Q, S, D w układzie AZERTY). Wyłączone: wyświetlana jest litera nadrukowana na klawiszu.
-The stick that moves a cursor over the bottom screen, to play without a mouse.	Drążek służący do poruszania kursorem po dolnym ekranie, umożliwiająca grę bez myszy.
-How fast the cursor crosses the screen.	Jak szybko kursor przesuwa się po ekranie.
-Slower near the middle of the stick for aiming, faster when it stays pushed all the way.	W środkowej części drążka porusza się wolniej, co ułatwia celowanie, a szybciej, gdy drążek jest wciśnięty do końca.
-How many times faster the game runs while fast-forward is held or switched on.	O ile razy szybciej działa gra, gdy przycisk przyspieszenia jest wciśnięty lub włączony.
-Hold the rewind key to go back a few seconds in time; uses a little processor and memory.	Przytrzymaj klawisz przewijania do tyłu, aby cofnąć się o kilka sekund; funkcja ta zużywa niewiele mocy procesora i pamięci.
-How many seconds you can go back.	O ile sekund możesz się cofnąć.
-The pause menu's language; the game's own text stays in the cartridge's language.	Język menu pauzy; teksty w samej grze pozostają w języku kartridża.
-A notice in the corner of the screen when you unlock an achievement.	Powiadomienie wyświetlane w rogu ekranu po odblokowaniu osiągnięcia.
-Runs the game several times faster while held (the speed is on the General page).	Podczas przytrzymania tej opcji gra działa kilkakrotnie szybciej (prędkość można ustawić na stronie Ogólne).
-Switches fast-forward on or off.	Włącza lub wyłącza funkcję przewijania do przodu.
-Presses A over and over while held, to go through dialogue quickly.	Aby szybko przejść przez dialog, należy przytrzymać przycisk A i naciskać go wielokrotnie.
-Switches Auto-A on or off.	Włącza lub wyłącza funkcję Auto-A.
-Goes back in time while held, a few seconds at most.	Podczas przytrzymania cofa, najwyżej o kilka sekund.
-Keeps the game exactly as it is in the chosen slot; the game's own save is not touched.	Zachowuje stan gry dokładnie taki, jaki jest w wybranym slocie; nie ma to wpływu na plik zapisu samej gry.
-Brings back the game kept in the chosen slot.	Przywraca grę zapisaną w wybranym slocie.
-Freezes the game without opening the menu.	Powoduje zamrożenie gry bez otwierania menu.
-Writes a report of the game's state, to join to a bug report.	Tworzy raport dotyczący stanu gry, który można dołączyć do zgłoszenia błędu.
-Widescreen	Ekran panoramiczny
-How the two DS screens share the window when Widescreen is off: Stacked as on the DS, Hybrid with the bottom screen large beside both small ones.	Jak dwa ekrany DS dzielą okno, gdy tryb panoramiczny jest wyłączony: ułożone jeden nad drugim, tak jak na konsoli DS, lub w trybie hybrydowym, gdzie dolny ekran jest duży, a obok niego znajdują się dwa małe.
-Vsync	Vsync
-Shows each frame in step with the screen, so the picture neither judders nor tears while it scrolls. Auto turns it on for 60 Hz screens, where the game then follows the screen's pace.	Wyświetla każdą klatkę w synchronizacji z ekranem, dzięki czemu obraz nie drga ani nie rozrywa się podczas przewijania. Funkcja włącza się automatycznie w przypadku ekranów o częstotliwości 60 Hz, a gra dostosowuje się wówczas do częstotliwości ekranu.
-On	Włączone
-Slots of the mods in use: %s	Listy używanych modów: %s
-These slots are the game's without mods. Mods that change the game's files have their own slots, which come back when the same mods are on again.	Te sloty dotyczą gry bez modów. Mody, które zmieniają pliki gry, mają swoje własne sloty, które pojawiają się ponownie, gdy te same mody zostaną ponownie włączone.
-These slots go with the mods in use: %s. Other mods have their own slots; these come back when the same mods are on again.	Te miejsca są powiązane z aktualnie używanymi modami: %s. Inne mody mają swoje własne miejsca; te powracają, gdy te same mody zostaną ponownie włączone.
-One screen large with the other small over it and the 3D widened to the screen's shape (experimental: menus stay 4:3); Auto picks 16:9, 21:9 or Off from your screen's shape.	Jeden duży ekran z drugim, mniejszym nałożonym na niego, a obraz 3D dopasowany do kształtu ekranu (funkcja eksperymentalna: menu pozostają w formacie 4:3); opcja Auto wybiera format 16:9, 21:9 lub Wyłączone na podstawie kształtu ekranu.
-Where the small screen sits over the large one.	Miejsce, w którym mały ekran znajduje się nad dużym.
-With the mouse: drag the small screen with the right button to place it, turn the wheel over it to resize it, and double-click it with the right button to put it back at its default place and size.	Za pomocą myszy: przeciągnij mały ekran prawym przyciskiem, aby go umieścić; obróć kółkiem myszy nad nim, aby zmienić jego rozmiar; kliknij dwukrotnie prawym przyciskiem, aby przywrócić domyślne położenie i rozmiar.
-The game data cannot be read:	Nie można odczytać danych gry:
-Delete this file and start the game again to make it again from your dump, or reinstall the game from the launcher.	Usuń ten plik i uruchom ponownie grę, aby odtworzyć ją na podstawie zrzutu, lub zainstaluj ponownie grę za pomocą launchera.
-Back where you left off	Wróć do miejsca, w którym skończyłeś
-Phone fits both DS screens on the phone with the touch controls; the others are the PC layouts.	Telefon obsługuje oba ekrany DS z funkcją dotykową; pozostałe to układy przeznaczone dla komputerów PC.
+DS original	Oryginał DS
+SCREENS	EKRANY
+Screen layout	Układ ekranów
+Phone fits both DS screens on the phone with the touch controls; the others are the PC layouts.	Telefon mieści oba ekrany DS na telefonie razem ze sterowaniem dotykowym; pozostałe to układy z komputera.
 Phone	Telefon
-Screen arrangement	Układ ekranu
+Stacked (DS)	Jeden nad drugim (DS)
+Side by side	Obok siebie
+Single screen	Pojedynczy ekran
+Screen arrangement	Rozmieszczenie ekranów
 Auto puts the screens one above the other, and side by side when the phone lies flat without the touch controls (a controller is connected). The button with two squares switches during the game.	W trybie Auto ekrany są wyświetlane jeden nad drugim, a gdy telefon leży płasko bez sterowania dotykowego (podłączony jest kontroler) – obok siebie. Przycisk z dwoma kwadratami służy do przełączania trybu podczas gry.
+Swap the screens	Zamień ekrany
 The top and bottom screens trade places.	Górny i dolny ekran zamieniają się miejscami.
 TOUCH CONTROLS	STEROWANIE DOTYKOWE
 Touch controls	Sterowanie dotykowe
 The buttons drawn on the screen. Auto shows them while no controller is connected.	Przyciski wyświetlane na ekranie. Funkcja Auto wyświetla je, gdy nie jest podłączony żaden kontroler.
+On	Włączone
+Off	Wyłączone
 Opacity	Nieprzezroczystość
 How visible the touch controls are.	Jak dobrze widoczne jest sterowanie dotykowe.
 Size	Rozmiar
 The size of the touch controls.	Rozmiar sterowania dotykowego.
 Hide after	Ukryj po
-The touch controls fade out after this many seconds without a touch and come back at the next touch; 0 keeps them shown. The button with the eye hides them by hand.	Sterowanie dotykowe znika po upływie tej liczby sekund bez dotknięcia i pojawia się ponownie przy następnym dotknięciu; wartość 0 sprawia, że pozostają widoczne. Przycisk z ikoną oka pozwala je ręcznie ukryć.
-Touch the bottom screen to use it as the stylus. The button with three bars opens the menu; Back does too.	Dotknij dolnej części ekranu, aby użyć go jako rysika. Przycisk z trzema kreskami otwiera menu; przycisk Powrót również.
+The touch controls fade out after this many seconds without a touch and come back at the next touch; 0 keeps them shown. The button with the eye hides them by hand.	Sterowanie dotykowe znika po tylu sekundach bez dotknięcia i wraca przy następnym dotknięciu; przy wartości 0 pozostaje widoczne. Przycisk z ikoną oka pozwala ukryć je ręcznie.
+Touch the bottom screen to use it as the stylus. The button with three bars opens the menu; Back does too.	Dotykaj dolnego ekranu jak rysikiem. Przycisk z trzema kreskami otwiera menu; przycisk Wstecz również.
+Display mode	Tryb wyświetlania
+Play in a window or on the whole screen (F11 switches during the game).	Graj w trybie okienkowym lub na całym ekranie (klawisz F11 pozwala przełączać tryby w trakcie gry).
+Window	Okno
+Full screen	Pełny ekran
+Vsync	Vsync
+Shows each frame in step with the screen, so the picture neither judders nor tears while it scrolls. Auto turns it on for 60 Hz screens, where the game then follows the screen's pace.	Wyświetla każdą klatkę synchronicznie z ekranem, dzięki czemu obraz nie drga ani nie rozrywa się podczas przewijania. Auto włącza ją na ekranach 60 Hz, gdzie gra dostosowuje się wtedy do tempa ekranu.
+One screen large with the other small over it and the 3D widened to the screen's shape (experimental: menus stay 4:3); Auto picks 16:10, 16:9, 21:9 or Off from your screen's shape.	Jeden duży ekran z drugim, mniejszym, nałożonym na niego, a obraz 3D poszerzony do kształtu ekranu (funkcja eksperymentalna: menu pozostają w formacie 4:3); Auto wybiera 16:10, 16:9, 21:9 lub Wyłączone na podstawie kształtu ekranu.
+In use: 	Używane: 
+Widescreen	Ekran panoramiczny
+How the two DS screens share the window when Widescreen is off: Stacked as on the DS, Hybrid with the bottom screen large beside both small ones.	Jak dwa ekrany DS dzielą okno, gdy tryb panoramiczny jest wyłączony: ułożone jeden nad drugim, tak jak na konsoli DS, lub w trybie hybrydowym, gdzie dolny ekran jest duży, a obok niego znajdują się dwa małe.
+Hybrid	Hybrydowy
+Pixel-perfect scaling	Skalowanie z zachowaniem dokładności co do piksela
+Enlarges only by whole multiples so every pixel has the same size; black bands fill the rest.	Powiększa wyłącznie o całkowite wielokrotności, dzięki czemu każdy piksel ma ten sam rozmiar; pozostałą przestrzeń wypełniają czarne pasy.
+In widescreen mode, hold the right click to place the small screen where you want, use the wheel over it to change its size, and double right-click to put it back at its default place and size.	W trybie panoramicznym przytrzymaj prawy przycisk myszy na małym ekranie, aby umieścić go w dowolnym miejscu, obróć nad nim kółko myszy, aby zmienić jego rozmiar, i kliknij dwukrotnie prawym przyciskiem, aby przywrócić domyślne położenie i rozmiar.
+Window size	Rozmiar okna
+The window's size in multiples of the DS screens: ×2 is twice their size.	Rozmiar okna jako wielokrotność ekranów DS: ×2 to dwa razy większy rozmiar.
+PICTURE	OBRAZ
+3D resolution	Rozdzielczość 3D
+Stop	Stop
+How the game shows its picture through your graphics card; Auto picks Direct3D 12 or Vulkan when it can. Used when the game starts.	Sposób, w jaki gra wyświetla obraz za pośrednictwem karty graficznej; Auto wybiera w miarę możliwości Direct3D 12 lub Vulkan. Używane podczas uruchamiania gry.
+Renderer	Renderer
+Needs Direct3D 12 or Vulkan: choose one in Renderer, then start the game again.	Wymaga Direct3D 12 lub Vulkan: wybierz jedną z tych opcji w sekcji Renderer, a następnie uruchom grę ponownie.
+SOUND	DŹWIĘK
+Volume	Głośność
+The sound is muted.	Dźwięk jest wyciszony.
+The game's volume, from 0 (silent) to 100.	Poziom głośności w grze, od 0 (cisza) do 100.
+Mute	Wycisz
+Mute in the background	Wycisz w tle
+No sound while another window is active.	Brak dźwięku, gdy aktywne jest inne okno.
+Sound smoothing	Wygładzanie dźwięku
+Off sounds like the DS; Linear and Cubic soften the hiss of high-pitched instruments, which the DS did not do.	Wyłączone brzmi jak DS; Liniowe i Kubiczne łagodzą szum instrumentów o wysokich tonach, czego konsola DS nie robiła.
+Off (DS)	Wyłączone (DS)
+Linear	Liniowe
+Cubic	Kubiczne
+Press a key…	Naciśnij klawisz…
+Controller	Kontroler
+Keyboard	Klawiatura
+Buttons by their place: A is the right one, whatever the controller.	Przyciski według położenia: A to ten po prawej stronie, niezależnie od typu kontrolera.
+Keys by their place: the names are those of your keyboard.	Klawisze według położenia: nazwy odpowiadają nazwom klawiszy na klawiaturze.
+Keys by the letter printed on your keyboard.	Klawisze według liter na klawiaturze.
+Press a button or move a stick	Naciśnij przycisk lub porusz drążkiem
+Choose a button on the DS, then press the key or button to bind.	Wybierz przycisk na konsoli DS, a następnie naciśnij klawisz lub przycisk, który chcesz przypisać.
+DEVICE	URZĄDZENIE
+Button icons	Ikony przycisków
+The buttons shown in the menus: the same choice as in the launcher's Settings.	Przyciski wyświetlane w menu: te same opcje, co w ustawieniach launchera.
+No controller connected	Nie podłączono kontrolera
+Controller detected: 	Wykryto kontroler: 
+Device to set up	Urządzenie do skonfigurowania
+Keys by their place	Klawisze według położenia
+On: a key keeps its place whatever the keyboard layout (W A S D are Z Q S D on AZERTY). Off: the letter printed on it.	Włączone: klawisz zachowuje swoje położenie niezależnie od układu klawiatury (W A S D to Z Q S D w układzie AZERTY). Wyłączone: liczy się litera nadrukowana na klawiszu.
+DS BUTTONS	PRZYCISKI DS
+TOUCH SCREEN	EKRAN DOTYKOWY
+Stylus cursor	Kursor rysika
+The stick that moves a cursor over the bottom screen, to play without a mouse.	Drążek służący do poruszania kursorem po dolnym ekranie, umożliwiający grę bez myszy.
+Right stick	Prawy drążek
+Left stick	Lewy drążek
+Cursor speed	Prędkość kursora
+How fast the cursor crosses the screen.	Jak szybko kursor przesuwa się po ekranie.
+Cursor acceleration	Przyspieszenie kursora
+Slower near the middle of the stick for aiming, faster when it stays pushed all the way.	Wolniej w pobliżu środka drążka, co ułatwia celowanie; szybciej, gdy drążek pozostaje wychylony do oporu.
+Touch: the stylus stays down at the cursor while held; moving the cursor meanwhile draws a line (passes, runs, shots in a match). Tap: a short touch at the cursor.	Dotyk: podczas przytrzymania rysik pozostaje przyciśnięty w miejscu kursora; przesuwanie kursora rysuje wtedy linię (podania, biegi, strzały w meczu). Stuknięcie: krótkie dotknięcie w miejscu kursora.
+Touch and Tap act at the controller's cursor; the mouse's left button is the stylus too.	Dotyk i Stuknięcie działają w miejscu kursora kontrolera; lewy przycisk myszy pełni również rolę rysika.
+SHORTCUTS	SKRÓTY
+Click an input to change it, + to add one. Right click, Delete or the controller's X removes the chosen one.	Kliknij przypisanie, aby je zmienić, lub +, aby dodać nowe. Prawy przycisk myszy, klawisz Delete lub X na kontrolerze usuwa wybrane.
+PORT FEATURES	FUNKCJE PORTU
+Fast-forward speed	Prędkość przewijania do przodu
+How many times faster the game runs while fast-forward is held or switched on.	Ile razy szybciej działa gra, gdy przewijanie do przodu jest przytrzymane lub włączone.
+Rewind	Cofanie
+Hold the rewind key to go back a few seconds in time; uses a little processor and memory.	Przytrzymaj klawisz cofania, aby cofnąć się o kilka sekund; zużywa trochę mocy procesora i pamięci.
+Rewind length	Długość cofania
+How many seconds you can go back.	O ile sekund możesz się cofnąć.
+Match difficulty	Poziom trudności meczu
+Normal is the original game. Hard and Expert: the rival team presses, marks, chooses its duels better, and its players are stronger.	Normalny to wersja podstawowa gry. Trudny i Ekspert: drużyna przeciwna prowadzi agresywną presję, skuteczniej kryje przeciwników, lepiej wybiera w bitwach komend, a jej zawodnicy są silniejsi.
+Normal is the original game. Hard and Expert: the rival team presses, marks and makes runs, and its players are stronger.	Normalny to wersja podstawowa gry. Trudny i Ekspert: drużyna przeciwna prowadzi agresywną presję, kryje przeciwników i przeprowadza ataki, a jej zawodnicy są silniejsi.
+Normalny	
+Trudny	
+Ekspert	
+ACCESSIBILITY	DOSTĘPNOŚĆ
+Colour filter	Filtr kolorów
+Recolours the picture so that the colours this colour vision mixes up are easier to tell apart.	Zmienia kolory obrazu tak, aby kolory, które są mylone przez tę wadę widzenia barw, były łatwiejsze do rozróżnienia.
+Protanopia	Protanopia
+Deuteranopia	Deuteranopia
+Tritanopia	Tritanopia
+Filter strength	Siła filtrowania
+How much the colours are moved.	O ile przesunięte są kolory.
+Menu size	Rozmiar menu
+Size of this menu and of the notices; larger than normal, the menu takes the whole window.	Rozmiar tego menu i komunikatów; większy niż zwykle menu zajmuje całe okno.
+High contrast	Wysoki kontrast
+This menu on a plain black frame, with brighter text and a thicker outline.	To menu na prostym czarnym tle, z jaśniejszym tekstem i grubszym obramowaniem.
+Reduce flashes	Ogranicz liczbę błysków
+Softens the white flashes of the whole screen (super techniques): the brightness rises a little at a time.	Zmiękcza białe przebłyski na całym ekranie (specjalne ruchy): jasność wzrasta stopniowo.
+Press instead of hold	Naciśnij, zamiast przytrzymywać
+The fast-forward and Auto-A keys switch on and off with a press: no key to keep held.	Klawisze przewijanie do przodu i Auto-A włączają się i wyłączają po jednym naciśnięciu: nie trzeba ich przytrzymywać.
+SPEEDRUN	SPEEDRUN
+Speedrun timer	Licznik czasu speedrunu
+In-game time in a corner of the screen, with splits at each chapter and each match won, and your personal best.	Czas gry wyświetlany w rogu ekranu, z podziałem na poszczególne rozdziały i wygrane mecze oraz twój rekord osobisty.
+Timer corner	Kącik z zegarem
+Where the timer sits on the screen.	Gdzie na ekranie znajduje się licznik czasu.
+Top left	W lewym górnym rogu
+Top right	W prawym górnym rogu
+Bottom left	W lewym dolnym rogu
+Bottom right	W prawym dolnym rogu
+Hold L + R + Select for one second to start a new run. Rewind, fast forward, quick saves and cheats mark the run as assisted.	Przytrzymaj przyciski L + R + Select przez jedną sekundę, aby rozpocząć nowy bieg. Przewijanie do tyłu, przewijanie do przodu, szybkie zapisy i kody powodują, że przebieg zostanie oznaczony jako wspomagany.
+INTERFACE	INTERFEJS
+Language	Język
+The pause menu's language; the game's own text stays in the cartridge's language.	Język menu pauzy; teksty w samej grze pozostają w języku kartridża.
+Achievement notifications	Powiadomienia o osiągnięciach
+A notice in the corner of the screen when you unlock an achievement.	Powiadomienie wyświetlane w rogu ekranu po odblokowaniu osiągnięcia.
+Match statistics	Statystyki meczu
+A card with the match's statistics after the final whistle; they are also in this menu during a match.	Karta zawierająca statystyki meczu po końcowym gwizdku; dane te są również dostępne w tym menu w trakcie meczu.
+Text speed	Szybkość tekstu
+How fast the letters of a dialogue appear. Instant shows each page at once.	Jak szybko wyświetlane są litery w dialogu. Opcja Natychmiast wyświetla cały tekst za jednym razem.
+As in the game	Tak jak w grze
+Fast	Szybko
+Instant	Natychmiast
+OPTIONS	OPCJE
+MODS IN USE	AKTYWNE MODY
+Options	Opcje
+1 option	1 opcja
+%d options	Opcje: %d
+No mod in use has options. Mods are added and turned on in the launcher.	Żaden z używanych modów nie posiada opcji. Mody dodaje się i włącza w launcherze.
+Quick save %d	Szybki zapis %d
+Empty	Puste
+Nothing saved here yet	Nie zapisano tu jeszcze niczego
+Save	Zapisz
+Load	Wczytaj
+Erase this quick save	Usuń ten szybki zapis
+A quick save keeps the game exactly as it is. It does not replace the game's own save.	Szybki zapis zachowuje grę dokładnie taką, jaka jest. Nie zastępuje własnego zapisu gry.
+During the game: 	W trakcie gry: 
+saves	zapisuje
+loads (the yellow slot).	wczytuje (żółty slot).
+These slots are the game's without mods. Mods that change the game's files have their own slots, which come back when the same mods are on again.	Te sloty dotyczą gry bez modów. Mody, które zmieniają pliki gry, mają swoje własne sloty, które pojawiają się ponownie, gdy te same mody zostaną ponownie włączone.
+These slots go with the mods in use: %s. Other mods have their own slots; these come back when the same mods are on again.	Te sloty są powiązane z używanymi modami: %s. Inne mody mają własne sloty; te wrócą, gdy te same mody zostaną ponownie włączone.
+Replace the quick save in slot %d?	Zastąpić szybki zapis w slocie %d?
+Replace	Zastąp
+Load the quick save in slot %d? Where you are now in the game is lost unless you saved it.	Wczytać szybki zapis ze slotu %d? Twoje obecne miejsce w grze zostanie utracone, chyba że gra została zapisana.
+Erase the quick save in slot %d? This cannot be undone. The game's own save is not touched.	Usunąć szybki zapis ze slotu %d? Tej czynności nie można cofnąć. Nie ma to wpływu na własny zapis gry.
+Erase	Usuń
+PHOTO MODE	TRYB FOTOGRAFICZNY
+The game stops and you move the camera freely around the 3D scene, then save the picture.	Gra zostaje wstrzymana, a gracz może swobodnie poruszać kamerą po scenie 3D, a następnie zapisać obraz.
+Open photo mode	Otwórz tryb fotografowania
+Photo size	Rozmiar zdjęcia
+Times the 3D resolution of the Display page (at most ×16).	Wielokrotność rozdzielczości 3D strony Obraz (maksymalnie ×16).
+Photos go to the screenshots folder, shown in the launcher's gallery.	Zdjęcia trafiają do folderu screenshots, widocznego w galerii launchera.
+GOAL REPLAY	POWTÓRKA GOLA
+After a goal in a match, watch the last seconds again in slow motion, with the free camera; then the match goes on exactly where it was.	Po strzeleniu bramki w meczu obejrzyj ostatnie sekundy jeszcze raz w zwolnionym tempie, korzystając z swobodnego ujęcia kamery; następnie mecz toczy się dalej dokładnie od tego miejsca.
+Watch the last goal again	Obejrzyj jeszcze raz ostatnią bramkę
+Offer the replay after each goal	Wyświetl powtórkę po każdym golu
+A notice for 5 seconds: press the replay shortcut to watch it.	Powiadomienie trwające 5 sekund: naciśnij skrót odtwarzania, aby je obejrzeć.
+Replay speed	Prędkość powtórki
+Slow motion is silent.	W zwolnionym tempie nie słychać dźwięku.
+Start before the goal	Zacznij przed bramką
+Seconds; the replay needs rewind (General page).	Sekundy; trzeba przewinąć powtórkę do tyłu (Strona ogólna).
+Quick saves	Szybkie zapisy
+Photo	Zdjęcie
+Display	Obraz
+Sound	Dźwięk
+Controls	Sterowanie
+General	Ogólne
+Mods	Mody
+Come back to this exact moment later	Wróć później dokładnie do tego momentu
+Slots of the mods in use: %s	Sloty używanych modów: %s
+Photo & replays	Zdjęcia i powtórki
+Stop the action and see it from any angle	Zatrzymaj akcję i obejrzyj ją pod dowolnym kątem
+Everything applies right away	Wszystkie zmiany działają od razu
+The game's volume	Głośność gry
+The DS buttons and the port's shortcuts	Przyciski konsoli DS i skróty portu
+Port features and notifications	Funkcje portu i powiadomienia
+Settings of the mods in use	Ustawienia używanych modów
+Press a key	Naciśnij klawisz
+Choose	Wybierz
+Change	Zmień
+Back	Powrót
+Pages	Strony
+Resume	Wznów
+Could not write the settings file	Nie udało się zapisać pliku ustawień
+Saved automatically	Zapisano automatycznie
+Pause	Pauza
+GAME	GRA
+SETTINGS	USTAWIENIA
+Restart	Restart
+Go back to the title screen? Progress since the last save will be lost.	Wrócić do ekranu tytułowego? Postępy od ostatniego zapisu zostaną utracone.
+Quit the game	Wyjdź z gry
+Close the game? Progress since the last save will be lost.	Zamknąć grę? Postępy od ostatniego zapisu zostaną utracone.
+Back to mods	Powrót do modów
+Restore this page	Przywróć tę stronę
+Put this page's settings back to their defaults?	Przywrócić domyślne ustawienia tej strony?
+Restore	Przywróć
+Your PC could not keep up with the 3D at ×%d: frames came late and the sound cut out. Switch the 3D resolution to ×%d? You can change it at any time on the Display page.	Twój komputer nie nadążał za obrazem 3D przy rozdzielczości ×%d: klatki pojawiały się z opóźnieniem, a dźwięk się przerywał. Czy chcesz zmienić rozdzielczość 3D na ×%d? Możesz to zrobić w dowolnym momencie na stronie Obraz.
+Switch to ×%d	Zmień do ×%d
+Keep ×%d	Zachowaj ×%d
+3D resolution too high	Rozdzielczość 3D jest zbyt wysoka
+rewind	przewiń do tyłu
+fast forward	przewiń do przodu
+savestates	zapisy stanu gry
+memory cheats	pamięć kody
+Next:	Dalej:
+ASSISTED	WSPOMAGANY
+STOPPED	ZATRZYMANO
+Attempts: %d	Próby: %d
+Assisted run: it will not be recorded	Przebieg wspomagany: nie zostanie zarejestrowany
+Run in progress	Przebieg trwa
+No run in progress	Nie ma żadnego przebiegu w toku
+New run	Nowy przebieg
+SPLITS	PODZIAŁ
+No split yet: they come by themselves, at each chapter and each match won.	Na razie nie ma podziału: przychodzą same, z każdym rozdziałem i każdym wygranym meczem.
+Used during this run:	Wykorzystano podczas tego przebiegu:
+RULES	ZASADY
+In-game time: the game's own frames, loadings included; the pause menu is not counted. The run starts when you leave the title screen.	Czas w grze: klatki z samej gry, łącznie z czasami ładowania; menu pauzy nie są wliczane. Przebieg rozpoczyna się w momencie opuszczenia ekranu tytułowego.
+Rewind, fast forward, savestates and memory cheats mark the run as assisted: it is shown in orange and never becomes your personal best.	Przewijanie do tyłu, przewijanie do przodu, zapisy stanu gry i kody pamięciowe powodują, że rozgrywka zostanie oznaczona jako wspomagana: jest ona wyświetlana na pomarańczowo i nigdy nie zostanie uznana za twój rekord życiowy.
+Splits file (LiveSplit .lss next to it):	Plik z podziałami (obok niego plik LiveSplit .lss):
+Goals	Gole
+Possession	Posiadanie
+Shots	Strzały
+Saves	Chwyty
+Passes	Podania
+Balls won	Wygrane piłki
+Techniques	Ruchy
+Your team	Twoja drużyna
+Rival	Rywal
+No match played since the game started. The statistics of the match in progress, or of the last one, are shown here.	Od rozpoczęcia rozgrywki nie rozegrano żadnego meczu. W tym miejscu wyświetlane są statystyki trwającego meczu lub ostatniego meczu.
+MATCH IN PROGRESS	TRWA MECZ
+LAST MATCH	OSTATNI MECZ
+Only the goals are known on this cartridge for now: its match memory is not mapped yet.	Na razie znane są jedynie gole tego kartridża: jego pamięć meczowa nie została jeszcze zmapowana.
+Measured from the game's memory while you play: possession counts the time each team holds the ball, a shot is a kick that reaches the rival's goal area, a technique is a player spending TP.	Dane mierzone z pamięci gry podczas rozgrywki: posiadanie piłki oznacza czas, przez jaki każda z drużyn ma piłkę w posiadaniu; strzał to kopnięcie, które dociera do pola bramkowego przeciwnika; technika to sytuacja, w której zawodnik zużywa PT.
+MATCH STATISTICS	STATYSTYKI MECZU
+No achievements found (achievements/achievements.json next to the game).	Nie znaleziono osiągnięć (plik achievements/achievements.json obok gry).
+/ %d unlocked	/ %d odblokowanych
+Secret achievement	Tajne osiągnięcie
+Keep playing to find out.	Graj dalej, żeby się dowiedzieć.
+ACHIEVEMENT UNLOCKED	OSIĄGNIĘCIE ODBLOKOWANE
+The PC is not keeping up at ×%d	Komputer nie nadąża przy ×%d
+Frames come late and the sound cuts out. Open the menu to switch the 3D resolution to ×%d.	Obraz pojawia się z opóźnieniem, a dźwięk się przerywa. Otwórz menu, aby zmienić rozdzielczość 3D na ×%d.
+Save the photo	Zapisz zdjęcie
+Reset the camera	Zresetuj kamerę
+Back to the game	Powrót do gry
+CAMERA	KAMERA
+Zoom	Powiększ
+Tilt	Pochylenie
+2D elements drawn in 3D	Elementy 2D narysowane w 3D
+Off: only the 3D scene, without the flat marks and menus.	Wyłączone: tylko scena 3D, bez płaskich oznaczeń i menu.
+LOOK	ZOBACZ
+Contrast	Kontrast
+Saturation	Nasycenie
+Brightness	Jasność
+Vignette	Miniatura
+None	Brak
+Black & white	Czarno-białe
+Sepia	Sepia
+Warm	Ciepło
+Cold	Zimno
+Tone	Ton
+PHOTO	ZDJĘCIE
+Touch screen	Ekran dotykowy
+The bottom screen under the photo.	Ekran na dole, pod zdjęciem.
+%d × %d pixels	%d × %d pikseli
+Nobody else on this map and channel right now. Players who come here appear in the game and in this list.	W tej chwili na tej mapie i na tym kanale nie ma nikogo innego. Gracze, którzy tu przychodzą, pojawiają się w grze oraz na tej liście.
+FRIENDS	ZNAJOMI
+None of your friends is online right now. Adding friends and accepting requests is done in the launcher, in Multiplayer.	Żaden z twoich znajomych nie jest obecnie online. Dodawanie znajomych i akceptowanie zaproszeń odbywa się w programie uruchamiającym, w sekcji Tryb wieloosobowy.
+Settings	Ustawienia
+Players	Gracze
+Friends	Znajomi
+QUIT THE GAME	WYJDŹ Z GRY
+Online, your progress is the game's own save: each time the game saves, it is sent to the server, and once more when you quit.	W trybie online twoje postępy są zapisywane bezpośrednio w grze: za każdym razem, gdy gra zapisuje stan, dane są wysyłane na serwer, a dodatkowo jeszcze raz po zamknięciu gry.
+Close the game? Your last save is sent to the server; what you did since then is lost.	Zamknąć grę? Twój ostatni zapis zostanie przesłany na serwer; wszystko, co zrobiłeś od tego momentu, zostanie utracone.
+Nobody else here right now.	W tej chwili nie ma tu nikogo innego.
+and %d more	i %d więcej
+A	A
+B	B
+X	X
+Y	Y
+L	L
+R	R
+Start	Start
+Select	Select
+Up	Góra
+Down	Dół
+Pause menu	Menu pauzy
+Fast-forward (hold)	Przewijanie do przodu (przytrzymaj)
+Fast-forward (toggle)	Przewijanie do przodu (przełącz)
+Auto-A (hold)	Auto-A (przytrzymaj)
+Auto-A (toggle)	Auto-A (przełącz)
+Rewind (hold)	Cofnij (przytrzymaj)
+Quick save	Szybkie zapisywanie
+Quick load	Szybkie wczytywanie
+Previous slot	Poprzedni slot
+Next slot	Następny slot
+Screenshot	Zrzut ekranu
+Fullscreen	Pełny ekran
+Photo mode	Tryb fotograficzny
+Report a problem	Zgłoś problem
+Players here (hold)	Gracze tutaj (przytrzymaj)
+Chat	Czat
+Runs the game several times faster while held (the speed is on the General page).	Podczas przytrzymania gra działa kilkakrotnie szybciej (prędkość można ustawić na stronie Ogólne).
+Switches fast-forward on or off.	Włącza lub wyłącza funkcję przewijania do przodu.
+Presses A over and over while held, to go through dialogue quickly.	Naciska A raz za razem, gdy jest przytrzymany, aby szybko przejść przez dialogi.
+Switches Auto-A on or off.	Włącza lub wyłącza funkcję Auto-A.
+Goes back in time while held, a few seconds at most.	Podczas przytrzymania cofa się w czasie, najwyżej o kilka sekund.
+Keeps the game exactly as it is in the chosen slot; the game's own save is not touched.	Zachowuje grę dokładnie taką, jaka jest, w wybranym slocie; nie ma to wpływu na własny zapis gry.
+Brings back the game kept in the chosen slot.	Przywraca grę zapisaną w wybranym slocie.
+Freezes the game without opening the menu.	Zatrzymuje grę bez otwierania menu.
+Stops the game: move the camera around the 3D scene and save the picture.	Zatrzymuje grę: umożliwia poruszanie kamerą po scenie 3D i zapisanie obrazu.
+In a match, plays the last goal again in slow motion, then goes back to the match.	Podczas meczu ponownie odtwarza ostatnią bramkę w zwolnionym tempie, a następnie wraca do meczu.
+Writes a report of the game's state, to join to a bug report.	Tworzy raport dotyczący stanu gry, który można dołączyć do zgłoszenia błędu.
+Shows the players around you while held.	Po przytrzymaniu przycisku wyświetla graczy znajdujących się w pobliżu.
+Opens the chat line: Enter sends, Tab changes the channel, Escape closes it.	Otwiera okno czatu: klawisz Enter wysyła wiadomość, klawisz Tab zmienia kanał, a klawisz Escape zamyka okno.
+Opens the online menu on your friends.	Otwiera menu online twoich znajomych.
+Touch (hold)	Dotyk (przytrzymaj)
+Tap	Stuknięcie
+Kickoff	Rozpoczęcie
+Save the game for the first time.	Zapisz grę po raz pierwszy.
+Chapter 2	Rozdział 2
+Reach chapter 2 of the story.	Przejdź do rozdziału 2 fabuły.
+Chapter 3	Rozdział 3
+Reach chapter 3 of the story.	Przejdź do rozdziału 3 fabuły.
+Chapter 4	Rozdział 4
+Reach chapter 4 of the story.	Przejdź do rozdziału 4 fabuły.
+Chapter 5	Rozdział 5
+Reach chapter 5 of the story.	Przejdź do rozdziału 5 fabuły.
+Chapter 6	Rozdział 6
+Reach chapter 6 of the story.	Przejdź do rozdziału 6 fabuły.
+Chapter 7	Rozdział 7
+Reach chapter 7 of the story.	Przejdź do rozdziału 7 fabuły.
+Chapter 8	Rozdział 8
+Reach chapter 8 of the story.	Przejdź do rozdziału 8 fabuły.
+Chapter 9	Rozdział 9
+Reach chapter 9 of the story.	Przejdź do rozdziału 9 fabuły.
+Chapter 10	Rozdział 10
+Reach chapter 10 of the story.	Przejdź do rozdziału 10 fabuły.
+Team level 10	Poziom drużyny 10
+Raise the team's level to 10.	Podnieś poziom drużyny do 10.
+Team level 25	Poziom drużyny 25
+Raise the team's level to 25.	Podnieś poziom drużyny do 25.
+Team level 50	Poziom drużyny 50
+Raise the team's level to 50.	Podnieś poziom drużyny do 50.
+Team level 75	Poziom drużyny 75
+Raise the team's level to 75.	Podnieś poziom drużyny do 75.
+Team level 99	Poziom drużyny 99
+Raise the team's level to 99.	Podnieś poziom drużyny do 99.
+16 players	16 graczy
+Have 16 players on your roster.	Posiadaj w składzie 16 zawodników.
+30 players	30 graczy
+Have 30 players on your roster.	Posiadaj w składzie 30 zawodników.
+50 players	50 graczy
+Have 50 players on your roster.	Posiadaj w składzie 50 zawodników.
+100 players	100 graczy
+Have 100 players on your roster.	Posiadaj w składzie 100 zawodników.
+10 hours played	10 godzin gry
+Play for 10 hours (the save's play time).	Graj przez 10 godzin (czas gry w tym zapisie).
+50 hours played	50 godzin gry
+Play for 50 hours (the save's play time).	Graj przez 50 godzin (czas gry w tym zapisie).
+100 hours played	100 godzin gry
+Play for 100 hours (the save's play time).	Graj przez 100 godzin (czas gry w tym zapisie).
+Firestorm	Firestorm
+Finish the story (the lightning bolt shows next to the chapter).	Ukończ fabułę (obok rozdziału pojawia się ikona błyskawicy).
+Text font (HD)	Czcionka tekstu (HD)
+"The game's letters" keeps the DS's text as it is. A font draws the text again at high resolution, with the 3D resolution above ×1, in the same place.	„Litery z gry” pozostawia tekst z DS bez zmian. Czcionka rysuje tekst od nowa w wysokiej rozdzielczości, w tym samym miejscu, gdy rozdzielczość 3D jest wyższa niż ×1.
+The game's letters (unchanged)	Litery z gry (bez zmian)
+The exact moment could not be used: you are back at your last save.	Nie udało się przywrócić dokładnie tego momentu: powróciłeś do ostatniego zapisanego stanu gry.
+The server put your game back to its last save.	Serwer przywrócił twoją grę do stanu z ostatniego zapisu.
+You were away too long: you are back at your last save.	Byłeś nieobecny zbyt długo: powróciłeś do ostatniego zapisanego stanu gry.
+kept on this PC until the connection is back	przechowywane na tym komputerze do czasu przywrócenia połączenia
+up to date on the server	aktualne na serwerze
+Your session is still open	Twoja sesja jest nadal otwarta
+Go back to the exact moment you left?	Wrócić do dokładnie tej chwili, w której wyszedłeś?
+Yes	Tak
+No	Nie
+The server is getting your game ready.	Serwer przygotowuje twoją grę.
+Your adventure begins.	Twoja przygoda się zaczyna.
+The server keeps your game as you play	Serwer zapisuje stan gry w trakcie rozgrywki
+Time-out	Przerwa
+Your online save could not be read, so the game did not start.	Nie udało się odczytać pliku zapisu online, więc gra się nie uruchomiła.
+Your progress was not replaced. Close the game everywhere else, then start it online again. If this message comes back, ask for help on our Discord.	Twoje postępy nie zostały zapisane. Zamknij grę na wszystkich urządzeniach, a następnie uruchom ją ponownie w trybie online. Jeśli ten komunikat pojawi się ponownie, poproś o pomoc na naszym Discordzie.
+: the main program must keep its size	: program główny musi zachować swój rozmiar
+ (only the main program's data can change)	(zmieniać mogą się wyłącznie dane programu głównego)
+ is the game's own program, which a mod cannot contain: ship arm9.bin.bps	jest to plik należący do samej gry, którego mod nie może zawierać: arm9.bin.bps
+3D test: no 3D on the screen	Test 3D: na ekranie nie widać efektu 3D
+3D test: keep playing for ten seconds	Test 3D: graj przez dziesięć sekund
+3D test	Test 3D
+3D test: the file could not be written	Test 3D: nie udało się zapisać pliku
+3D test finished: the result is copied, paste it in a message	Test 3D zakończony: wynik został skopiowany, wklej go do wiadomości
+Warm-up	Rozgrzewka
+First half	Pierwsza połowa
+Half-time	Koniec 1 połowy
+Second half	Druga połowa
+Extra time	Dodatkowy czas
+Penalty shoot-out	Rzuty karne
+Full time	Koniec meczu
+Match disputed (Elo %s)	Mecz zakwestionowany (Elo %s)
+Match cancelled (Elo %s)	Mecz anulowany (Elo %s)
+Match completed (Elo %s)	Mecz zakończony (Elo %s)
+Disconnected	Odłączony
+Reconnecting...	Ponowne połączenie...
+Reconnected	Ponownie połączono
+Room %s joined	Pokój %s dołączył
+Match vs %s (%s)	Mecz vs %s (%s)
+Match live: %s vs %s	Mecz na żywo: %s vs %s
+GOAL! %s-%s	GOL! %s-%s
+Match aborted: sync mismatch	Przerwano połączenie: brak synchronizacji
+Sync check mismatch (%s/%s)	Niezgodność podczas sprawdzania synchronizacji (%s/%s)
+Spectating %s vs %s	Oglądanie %s vs %s
+Spectating ended	Zakończyło się oglądanie
+Player disconnected: %s s to come back	Gracza się rozłączył: %s s wrócił
+Player reconnected	Gracz ponownie nawiązał połączenie
+Match resumed (%s-%s)	Mecz został wznowiony (%s-%s)
+Trade completed	Transakcja zakończona
+Trade cancelled	Transakcja anulowana
+3D drawn by	Grafika 3D przez
+Your graphics card or its driver could not do it: the processor draws the 3D. The game's log says why.	Twoja karta graficzna lub jej sterownik nie są w stanie tego wykonać: to procesor generuje grafikę 3D. Przyczynę wskazuje log.
+Processor	Procesor
+Graphics card (test)	Karta graficzna (test)
+To do in a scene with 3D (a town, a match): draws it with the processor and with the graphics card, and notes the times and the differences. The game stands still for some fifteen seconds, then keep playing for ten. The result is copied, ready to paste in a message, and kept in a file.	By zrobić w scenie z grafiką 3D (miasto, mecz): narysować ją przy użyciu procesora i karty graficznej, a następnie zanotować czasy i różnice. Gra zatrzymuje się na około piętnaście sekund, po czym kontynuuje się rozgrywkę przez dziesięć sekund. Wynik jest kopiowany, gotowy do wklejenia w wiadomości, i zapisywany w pliku.
+Move a player	Przesuń gracza
+Team info	Informacje o drużynie
+World	Świat
+Private	Prywatne
+Group	Grupa
+Club	Klub
+invites you to their group	zaprasza cię do swojej grupy
+wants to be your friend	chce być twoim znajomym
+Leader	Lider
+YOUR GROUP · %d of %d	TWOJA GRUPA · %d of %d
+To %s	Do %s
+No message here yet.	Nie ma tu jeszcze żadnej wiadomości.
+Choose a player on the map or in the lists, then Message.	Wybierz gracza na mapie lub z listy, a następnie kliknij Wiadomość.
+Nobody chosen yet	Jeszcze nikogo nie wybrano
+Hello!	Witam!
+Good game!	Dobra gra!
+Shall we play together?	Zagramy razem?
+Thank you!	Dziękuję!
+See you later!	Do zobaczenia!
+Insults or harassment	Obrazy lub nękanie
+Spam or bad messages	Spam lub nieodpowiednie wiadomości
+Cheating	Oszukiwanie
+Offensive name	Obraźliwa nazwa
+Pretends to be someone else	Udaje, że jest kimś innym
+Something else	Coś innego
+Friend	Znajomy
+In your group	W twojej grupie
+Not on your map	Nie na twojej mapie
+You will no longer see each other or receive messages from each other. You can undo this in the launcher.	Nie będziecie już widzieć się nawzajem ani otrzymywać od siebie wiadomości. Możesz cofnąć tę zmianę w launcherze.
+Block this player	Zablokuj tego gracza
+You will no longer be friends.	Nie będziecie już znajomymi.
+Remove from friends	Usuń z listy znajomych
+What happened? A person reads each report; their last message is sent with it.	Co się stało? Każde zgłoszenie jest czytany przez daną osobę; wraz z nim wysyłana jest jej ostatnia wiadomość.
+Send a message	Wyślij wiadomość
+Accept the friend request	Zaakceptuj zaproszenie do grona znajomych
+Your friend request is waiting for an answer.	Twoja prośba o dodanie do znajomych czeka na odpowiedź.
+Add to friends	Dodaj do znajomych
+Invite to my group	Zaproś do mojej grupy
+Remove from the group	Usuń z grupy
+Block	Zablokuj
+Report	Zgłoś
+Nothing to do with this player right now.	W tej chwili nie ma to nic wspólnego z tym graczem.
+Invitation sent to %s	Zaproszenie wysłane do %s
+Friend request sent to %s	Wysłano zaproszenie do grona znajomych do %s
+You and %s are now friends	Ty i %s jesteście teraz znajomymi
+%s is no longer your friend	%s nie jest już twoim znajomym
+%s is blocked	%s jest zablokowany
+Report sent. Thank you.	Zgłoszenie zostało wysłane. Dziękuję.
+Too many requests: wait a little, then try again.	Zbyt wiele żądań: poczekaj chwilę, a potem spróbuj ponownie.
+You cannot contact this player	Nie można skontaktować się z tym graczem
+That did not work. Try again in a moment.	To nie zadziałało. Spróbuj ponownie za chwilę.
+or %s to answer	lub %s aby odpowiedzieć
+This player is no longer online	Ten gracz nie jest już online
+This player plays another game	Ten gracz gra w inną grę
+The group is full	Grupa jest pełna
+This player is already in a group	Ten gracz należy już do grupy
+Leave your group first	Wyjdź z grupy jako pierwszy
+Only the group's leader can do that	Tylko lider grupy może to zrobić
+This invitation is over	To zaproszenie już się zakończyło
+You are no longer in the group	Nie należysz już do tej grupy
+You are no longer in this club	Nie należysz już do tego klubu
+%s joined your group	%s dołączył do twojej grupy
+Your group is over	Wasza grupa się skończyła
+WAITING FOR YOUR ANSWER	CZEKANIE NA TWOJĄ ODPOWIEDŹ
+Accept	Zaakceptuj
+Decline	Odmów
+Leave the group	Opuść grupę
+No friend yet. Choose a player on the map or in the Players tab to add them; you can also add a friend by name in the launcher.	Nie masz jeszcze żadnych znajomych. Wybierz gracza na mapie lub w zakładce Gracze, aby go dodać; możesz również dodać znajomego, wpisując jego nazwę w launcherze.
+%d new message	%d nowa wiadomość
+%d new messages	%d nowe wiadomości
+Mods off online: %s. Everyone plays the same game.	Wyłączone mody w trybie online: %s. Wszyscy grają w tę samą grę.
+The game's data is not the one of the original cartridge, so the game did not start online.	Dane gry nie pochodzą z oryginalnego kartridża, więc gra nie uruchomiła się w trybie online.
+The game package was changed or is damaged. Delete it, then prepare the game again from your cartridge. Your online progress is safe.	Pakiet gry został zmodyfikowany lub jest uszkodzony. Usuń go, a następnie ponownie przygotuj grę z kartridża. Twoje postępy w trybie online są bezpieczne.
+This version of the game is too old to play online. Update it in the launcher.	Ta wersja gry jest zbyt stara, by można było grać w nią online. Zaktualizuj ją w launcherze.
+the .zip holds too much (over 2 GB unpacked)	plik .zip zawiera zbyt dużo danych (po rozpakowaniu ponad 2 GB)
+The match waits	Mecz czeka
+The connection with the other player is lost for now.	Na razie utracono połączenie z drugim graczem.
+Match between players	Mecz pomiędzy graczami
+The other player is on the way.	Drugi gracz jest już w drodze.
+Moving	Ruszanie
+Run with {MOVE}: a yellow arrow marks the player you control.	Biegnij z {MOVE}: żółta strzałka wskazuje postać, którą sterujesz.
+Hold {Y} and use {MOVE} to look around the pitch.	Przytrzymaj {Y} i użyj {MOVE} aby rozejrzeć się po boisku.
+Tip!	Wskazówka!
+Cut off a pass: run into its path with {MOVE}, or go for the ball with {A}.	Przechwyć podanie: wbiegnij mu w drogę z {MOVE} albo rusz po piłkę z {A}.
+{X} gives you the next player.	{X} daje ci kolejnego gracza.
+Hold {MOVE} towards a teammate and press {A}.	Przytrzymaj {MOVE} w stronę kolegi z drużyny i naciśnij {A}.
+Without a direction, the ball goes to the best placed one.	Jeśli nie ma wyznaczonego kierunku, piłka trafia do gracza znajdującego się w najlepszej pozycji.
+Keep running with {MOVE} and pass with {A} to keep the ball moving.	Biegaj dalej z {MOVE} i podaj {A} żeby gra toczyła się dalej. 
+One step ahead	Jeden krok naprzód
+The match waits while you choose with {MOVE} and {A}: take your time.	Mecz czeka, aż dokonasz wyboru za pomocą {MOVE} i {A}: nie spiesz się.
+At a time-out, hold {R} and use {MOVE} to place a teammate.	Podczas przerwy w grze przytrzymaj {R} i użyj {MOVE} aby umieścić kolegę z drużyny.
+Shot	Strzał
+Close to the goal, shoot with {B}!	Z bliska bramki strzelaj z {B}!
+Dribble	Drybling
+An opponent sticks to you? Turn away with {MOVE} or pass with {A}.	Przeciwnik nie daje ci spokoju? Odwróć się z {MOVE} lub podaj z {A}.
+Sprint	Sprint
+When a pass with {A} lands a little too far, your player runs to get it.	Gdy podanie z {A} jeśli piłka wyląduje nieco za daleko, twój zawodnik pobiegnie, by ją złapać.
+Special techniques	Specjalne ruchy
+In a duel, {X} opens the techniques: choose with {MOVE}, then {A}.	W bitwie komend, {X} otwiera listę ruchów: wybierz za pomocą {MOVE}, a potem {A}.
+They use up TP.	Zużywają PT.
+{SELECT} stops the match so you can give orders.	{SELECT} przerywa rozgrywkę, abyś mógł wydać polecenia.
+Hold {R} and use {MOVE} to move a player, {X} for the next one.	Przytrzymaj {R} i użyj {MOVE} aby ruszyć graczem, {X} na następnego.
+Walking around	Spacerowanie
+Walk with {MOVE}.	Spaceruj z {MOVE}.
+Hold {B} at the same time to run.	Przytrzymaj {B} w tym samym czasie by biegać.
+The menu	Menu
+{X} opens the menu: your players, your items, your formation, the save.	{X} otwiera menu: twoi gracze, twoje przedmioty, twoja formacja, zapis.
+Talk and examine	Porozmawiaj i przeanalizuj
+Walk up to someone and press {A} to talk.	Podejdź do kogoś i naciśnij {A} aby porozmawiać.
+{A} also examines some of the things around you.	{A} przygląda się też niektórym rzeczom w twoim otoczeniu.
+In short	Krótko mówiąc
+In a match: {MOVE} to run, {A} to pass, {B} to shoot.	W meczu: {MOVE} by biegać, {A} by podać, {B} by strzelić.
+Everywhere else: {MOVE} to walk or choose, {A} to confirm, {B} to go back.	Wszędzie indziej: {MOVE} by chodzić lub wybierać, {A} by potwierdzić, {B} by wrócić.
+Two faces	Dwie twarze
+In the formation, pick the player with the arrow sign, then press {L} or {R}: his attitude changes.	W formacji wybierz zawodnika oznaczonego strzałką, a następnie naciśnij {L} lub {R}: jego nastawienie się zmienia.
+The T sign	Znak T
+When the T shows, {B} shoots from anywhere on the pitch.	Kiedy pojawi się T, {B} strzela z dowolnego miejsca na boisku.
+Techniques with the T sign are made for it.	Techniki oznaczone symbolem T są do tego stworzone.
+Burning phase	Faza spalania
+Hold {L} or {R} to start the burning phase!	Przytrzymaj {L} lub {R} by rozpocząć fazę spalania!
+Only once a match!	Tylko raz na mecz!
+Match time!	Czas meczu!
+Run	Biegać
+Pass, go for the ball	Podaj, idź po piłkę
+Next player, techniques	Kolejny gracz, techniki
+Hold: burning phase	Przytrzymaj: faza spalania
+{A} to continue	{A} by kontynuować
+the stick	rysik
+the arrow keys	klawisze strzałek
+Aim with {MOVE}, {A} sends the ball	Celuj za pomocą {MOVE}, {A} podaje piłkę
+{B} cancels the pass	{B} anuluje podanie
+Loading...	Wczytywanie...
+Saving... Do not close the game.	Zapisywanie... Nie zamykaj gry.
+The save could not be read. Restart the game.	Nie udało się odczytać zapisu. Uruchom grę ponownie.
+The save could not be written. Restart the game.	Nie udało się zapisać stanu gry. Uruchom grę ponownie.
+With {B}:	Z {B}:
+Change the sound and what {B} does.	Zmień dźwięk i co jeszcze {B} robi.
+the D-pad	krzyżak kierunkowy
+The connection does not answer…	Połączenie nie odpowiada…
+starts once you can walk around	zacznie się, gdy będziesz mógł chodzić
+Your game is kept on the server as you play. Next time, you can go on from where you quit.	Twoja gra jest zapisywana na serwerze w trakcie gry. Następnym razem możesz kontynuować od miejsca wyjścia.
+Your game is kept on the server once you can walk around. If you quit before that, the opening starts again.	Twoja gra jest zapisywana na serwerze, gdy będziesz móc chodzić. Jeśli wyjdziesz wcześniej, początek zacznie się od nowa.
+Close the game? Next time, you can go on from this moment.	Zamknąć grę? Następnym razem możesz kontynuować od tego momentu.
+Close the game? The opening will start again next time.	Zamknąć grę? Następnym razem początek zacznie się od nowa.
+Challenge	Wyzwanie
+challenges you to a match	wyzywa cię na mecz
+Challenge sent to %s	Wyzwanie wysłane do %s 
+Your challenge is waiting for an answer.	Twoje wyzwanie czeka na odpowiedź.
+%s refused your challenge %s odrzucił twoje wyzwanie	
+%s is no longer online	%s nie jest już online
+%s is not available right now	%s nie jest teraz dostępny
+%s does not have eleven players yet	%s nie ma jeszcze jedenastu graczy
+%s cannot play this match with their game	%s nie może rozegrać tego meczu ze swoją grą
+Your team needs eleven players to play a match	Aby rozegrać mecz, twoja drużyna potrzebuje jedenastu zawodników
+%s did not answer	%s nie odpowiedział
+Match against %s: here we go!	Mecz przeciwko %s: no to zaczynamy!
+Match against %s	Mecz przeciwko %s
+Do you want to play? The match starts right away, with your story team.	Chcesz zagrać? Mecz zaczyna się od razu z twoją drużyną fabularną.
+Victory!	Zwycięstwo!
+Defeat	Porażka
+Draw	Remis
+Match stopped	Mecz został przerwany
+Shoot-out: %s	Rzuty karne: %s
+%s left the match.	%s opuścił mecz.
+The connection was lost before the end.	Połączenie zostało przerwane przed zakończeniem.
+The match did not take place	Mecz się nie odbył
+Rematch	Rewanż
+%s wants a rematch! %s chce rewanż!	
+Your match starts as soon as you finish here.	Twój mecz rozpocznie się zaraz jak skończysz tutaj.
+Goalkeeper	Bramkarz
+GK	BK
+Defender	Obrońca
+DF	OB
+Midfielder	Pomocnik
+MF	PM
+Forward	Napastnik
+FW	NP
+Kick	Kopnięcie
+Body	Ciało
+Control	Kontrola
+Guard	Obrona
+Stamina	Kondycja
+Guts	Odwaga
+Lv.	Pz.
+Wind	Wiatr
+Wood	Drewno
+Fire	Ogień
+Earth	Ziemia
+No. %d	Nr. %d
+FP	PS
+TP	PT
+DRIBBLE	DRYBLING
+BLOCK	BLOK
+SHOT	STRZAŁ
+CATCH	CHWYT
+SKILL	UMIEJĘTNOŚĆ
+To learn	By się nauczyć
+Experience	Doświadczenie
+OK	OK
+Team	Drużyna
+Reserve	Rezerwa
+Leave	Wyjść
+Swap	Zamień
+Put here	Umieść tutaj
+Exclude	Wyklucz
+Equipment	Wyposażenie
+Items	Przedmioty
+Name	Imię
+Level	Poziom
+Do you really want to exclude %s from the team?	Czy naprawdę chcesz wykluczyć %s z drużyny?
+%s cannot be moved for now.	%s na razie nie można go przenieść.
+The team needs at least 11 players.	Drużyna potrzebuje co najmniej 11 zawodników.
+The match goes on in %d s	Mecz trwa dalej w %d s
+The other player has %d s left	Inny gracz %d wyszedł
+Waiting for the other player	Czekanie na drugiego gracza
+Not enough TP	Za mało PT
+Partners not available	Partnerzy niedostępni
+Keeper in the box	Bramkarz w polu karnym
+Not possible now	W tej chwili to niemożliwe
+Advantage	Przewaga
+How sharp the 3D is. A larger size asks more of your PC; Auto takes the largest one it keeps at full speed.	Jak wyraźny jest obraz 3D. Większy rozmiar wymaga większej mocy obliczeniowej komputera; tryb Auto wybiera największy rozmiar, który pozwala zachować pełną płynność odtwarzania.
+Both draw the same picture: the processor works on every PC, the graphics card keeps the large sizes smooth (being tested).	Oba rysują ten sam obraz: procesor działa na każdym komputerze, a karta graficzna zapewnia płynne wyświetlanie dużych obrazów (w trakcie testów).
+ADVANCED	ZAAWANSOWANE
+PREVIEW	PODGLĄD
+Too much for your processor in this scene: the game would slow down. Choose a smaller 3D resolution, or let the graphics card draw the 3D.	W tej scenie obciążenie procesora jest zbyt duże: gra zacznie zwalniać. Wybierz niższą rozdzielczość 3D lub pozwól karcie graficznej renderować grafikę 3D.
+Too much for your PC in this scene: the game would slow down. Choose a smaller 3D resolution.	Ta scena jest zbyt wymagająca dla twojego komputera: gra zacznie działać wolniej. Wybierz niższą rozdzielczość 3D.
+Too much for your processor in this scene, even at the smallest size: the game would slow down. Let the graphics card draw the 3D.	W tej scenie to zbyt duże obciążenie dla procesora, nawet przy najmniejszym rozmiarze: gra zaczęłaby zwalniać. Niech karta graficzna zajmie się renderowaniem 3D.
+Too much for your PC in this scene, even at the smallest size: the game would slow down.	W tej scenie obciążenie komputera jest zbyt duże, nawet przy najmniejszym rozmiarze: gra zaczęłaby działać wolniej.
+No 3D in this scene: open this page in a town or a match to judge the 3D.	W tej scenie nie ma efektu 3D: otwórz tę stronę w mieście lub meczu, aby ocenić efekt 3D.
+Your game, at its real size. The right stick shows another part.	Twoja gra w rzeczywistym rozmiarze. Prawy drążek pozwala wyświetlić inną część.
+Your game, at its real size. Drag the picture to see another part.	Twoja gra w rzeczywistych rozmiarach. Przeciągnij obrazek, aby obejrzeć inną część.
+Hold to compare with before	Przytrzymaj, aby porównać z poprzednim stanem
+Before	Przed
+Now	Teraz
+This cartridge cannot be played online yet. Your own game is untouched: start it in Solo.	Z tego kartridża nie można jeszcze grać online. Twoja gra pozostaje nienaruszona: uruchom ją w trybie Solo.
+Run the test	Przeprowadź test
+Usual	Zwykle
+Position	Pozycja
+Element	Żywioł
+Search a name	Wyszukaj imię
+Sort the reserve	Posortuj rezerwę
+Show everyone	Pokaż wszystkim
+compared with %s	w porównaniu z %s
+No player matches.	Nie znaleziono żadnych graczy.
+Sort and filter	Sortuj i filtruj
+Drag a player onto another to swap them.	Przeciągnij jednego gracza na drugiego, aby ich zamienić.
+Defense	Obrona
+Midfield	Pomoc
+Attack	Atak
+Bench	Ławka
+Menu	Menu
+Objective	Zadanie
+Open	Otwórz
+New	Nowe
+All FP	Wszystko PS
+All TP	Wszystko PT
+All FP and TP	Wszystko PS i PT
+FP and TP	PS i PT
+Full	Pełny
+To use	Do użycia
+Important	Ważny
+Nothing here.	Nic tu nie ma.
+Give it to whom?	Komu to dać?
+Give	Daj
+Choose a player	Wybierz gracza
+Throw away	Wyrzuć
+Formation	Formacja
+Throw away one %s?	Wyrzcić jeden %s?
+Boots	Buty
+Accessory 1	Akcesoria 1
+Accessory 2	Akcesoria 2
+Gloves	Rękawice
+Gloves (the whole team's)	Rękawice (całego zespołu)
+Nothing	Nic
+Nothing in the bag for this place.	Nie ma nic w torbie na to miejsce.
+Put on	Załóż
+Take off	Zdejmij
+Formations	Formacje
+Move	Ruch
+Key player	Kluczowy gracz
+This team cannot play like this.	Ta drużyna nie może tak grać.
+Worn	Zużyte
+Drinks	Napoje
+Food	Jedzenie
+Meals	Posiłki
+Time left	Pozostały czas
+1st half	1 połowa
+2nd half	2 połowa
+Tired	Zmęczony
+%d TP short	%d PT krótki
+Free	Darmowy
+Same element	Ten sam żywioł
+Stronger element: %s	Silniejszy żywioł: %s
+Power	Moc
+Best team	Najlepsza drużyna
+Your line-ups	Wasze składy
+Balanced	Zrównoważony
+Attack first	Najpierw atak
+Defense first	Najpierw obrona
+Line-up %d	Skład %d
+As it was before	Tak jak wcześniej
+These numbers are our own reckoning, not the game's.	Liczby te pochodzą z naszych własnych obliczeń, a nie z gry.
+Line-ups	Składy
+Use	Użyj
+Players who cannot take their place: %d	Zawodnicy, którzy nie mogą zająć swoich miejsc: %d
+You have not played against them yet.	Jeszcze nie grałeś przeciwko nim.
+You have not met this player yet.	Jeszcze nie spotkałeś tego gracza.
+Nobody.	Nikt.
+First year	Pierwszy rok
+Second year	Drugi rok
+Third year	Trzeci rok
+Recruit this player to know more.	Zatrudnij tego gracza, aby dowiedzieć się więcej.
+Index	Album
+Raimon	Raimon
+Rival teams	Drużyny rywali
+By place	Według miejsca
+%d players out of %d	%d graczy z %d
+Everyone	Wszyscy
+New ones only	Tylko nowe
+Search	Szukaj
+Football blog	Blog piłkarski
+%d post not read	%d nieprzeczytany wpis
+%d posts not read	Nieprzeczytane wpisy: %d
+Nothing has been posted yet.	Nie ma jeszcze żadnych wpisów.
+Comment	Komentarz
+Next one not read	Następny nieprzeczytany
+Records	Rekordy
+Playing time	Czas gry
+Friendly matches played	Rozegrane mecze towarzyskie
+Challenges played	Rozegrane wyzwania
+Players recruited in all	Zwerbowani zawodnicy łącznie
+Players in the club	Zawodnicy w klubie
+Matches and team	Mecze i drużyna
+Players index	Indeks zawodników
+Shirts	Koszulki
+Collections	Kolekcje
+Best scorers	Najlepsi strzelcy
+%d goal	%d gol
+%d goals	Gole: %d
+Most used	Najczęściej używani
+%d time	%d raz
+%d times	%d razy
+%d known out of %d	Znane: %d z %d
+Manuals	Podręczniki
+Neither known by one of your players nor in one of your manuals yet.	Żaden z twoich zawodników jej nie zna i nie masz jeszcze jej podręcznika.
+They know it	Znają ją
+Sort: %s	Sortowanie: %s
+More players	Więcej graczy
+Let it through	Przepuść
+Change form	Zmień forme
+Not learned yet	Jeszcze się tego nie nauczył
+Free: a manual can teach one	Za darmo: z podręcznika można się tego nauczyć
+Already known	Już to wie
+Cannot learn it	Nie może się tego nauczyć
+Nobody	Nikt
+Partners: %s	Partnerzy: %s
+No manual in the bag.	W torbie nie ma podręcznika.
+Learn	Naucz
+Partners	Partnerzy
+Forget	Zapomnij
+Which one goes, for %s?	Który z nich pasuje do %s?
+Teach %s to %s?	Nauczyć %s do %s?
+Forget %s and learn %s? Zapomnieć %s i nauczyć %s?	
+Slot %d saved	Slot %d zapisany
+Slot %d is empty	Slot %d jest pusty
+Slot %d: damaged file	Slot %d: uszkodzony plik
+Slot %d: from another build of the game	Slot %d: z innej kompilacji gry
+Slot %d loaded	Slot %d wczytany
+Tournament	Turniej
+National tournament	Turniej krajowy
+Qualifiers	Eliminacje
+First round	Pierwsza runda
+Quarter-final	Ćwierćfinał
+Semi-final	Półfinał
+Final	Finał
+Winner	Zwycięzca
+against	kontra
+Placement	Położenie
+Give your players instructions	Przekaż swoim graczom instrukcje
+Move your players on the field	Przesuń swoich graczy po boisku
+Place a player near the ball	Ustaw gracza w pobliżu piłki
+One of your players is too close to the ball	Jeden z twoich graczy znajduje się zbyt blisko piłki
+Take your players out of the penalty area	Wyprowadź swoich zawodników z pola karnego
+Begin	Zacznij
+This is how both teams stand	Oto aktualna sytuacja obu drużyn
+Best equipment	Najlepsze wyposażenie
+Put this on %s?	Założyć to %s?
+The whole team	Cała drużyna
+Heal the whole team	Wylecz cały zespół
+Heal the whole team with this?	Wyleczyć tym cały zespół?
+Element duels	Pojedynki żywiołów
+for you	dla ciebie
+against you	przeciw tobie
+even	nawet
+What beats what	Co bije co
+Disadvantage	Niekorzyść
+No advantage	Brak przewagi
+Play the match	Rozegraj mecz
+For friendly matches and multiplayer	Na mecze towarzyskie i tryb wieloosobowy
+Wear	Załóż
+Player or goalkeeper	Zawodnik lub bramkarz
+own goal	samobój
+Half time	Przerwa
+The match	Mecz
+No goal yet	Jeszcze bez gola
+The most tired	Najbardziej zmęczeni
+fair play	czysta gra
+Prestige	Prestiż
+Friendship	Przyjaźń
+No item this time	Tym razem nie ma żadnego przedmiotu
+Team level	Poziom drużyny
+This game	Ta gra
+%d h %02d of play since	%d h %02d gry od tego czasu
+Last save	Ostatni zapis
+Your game is saved.	Gra została zapisana.
+Saving...	Zapisywanie...
+The game could not be saved. Try again.	Nie udało się zapisać gry. Spróbuj ponownie.
+The save is another player's game: it would be replaced.	To zapis innego gracza: zostałby zastąpiony.
+The save is further than this game: it would be replaced.	Zapis jest dalej niż ta gra: zostałby zastąpiony.
+Replace it	Zastąp
+%d in the bag	%d w kieszeni
+Never had	Nigdy nie miał
+Knows it	Wie o tym
+Can learn it	Może się tego nauczyć
+Shop	Sklep
+Sell	Sprzedaj
+Buy	Kup
+Nothing to sell.	Nie ma nic do sprzedania.
+What it would give them	Co by im to dało
+If they wear it	Jeśli to noszą
+Who can learn it	Kto może się tego nauczyć
+Sold: %d x %s	Sprzedane: %d x %s
+Bought: %d x %s	Kupione: %d x %s
+Put on: %s	Załóż: %s
+99 already: no more of it	Już jest 99: nie będzie więcej
+Not enough points	Za mało punktów
+You will have	Będziesz mieć
+You will have left	Będziesz mieć pozostało
+Quantity	Ilość
+Sell %d x %s for %d?	Sprzedać %d x %s za %d?
+Buy %d x %s for %d?	Kupić %d x %s za %d?
+Friendly matches	Mecze towarzyskie
+Win a match to open the next one	Wygraj mecz, aby odblokować następny
+Kick-off	Start
+Reward	Nagroda
+Choose a team	Wybierz drużynę
+Wins	Zwycięstwa
+To win	Aby wygrać
+Play with my team	Graj moją drużyną
+With the multiplayer team	Z drużyną wieloosobową
+Together	Razem
+Two consoles	Dwie konsole
+You win:	Wygrywasz:
+Your team does not meet the condition of this match.	Twoja drużyna nie spełnia warunku tego meczu.
+There is nobody in the multiplayer team.	W drużynie wieloosobowej nikogo nie ma.
+The multiplayer team has no crest yet.	Drużyna wieloosobowa nie ma jeszcze herbu.
+You need eleven players.	Potrzebujesz jedenastu zawodników.
+The game will be saved. Go on?	Gra zostanie zapisana. Kontynuować?
+Play	Graj
+Summit matches	Mecze na szczycie
+Every match won	Wszystkie mecze wygrane
+An S everywhere	Wszędzie S
+GAME SETTINGS	USTAWIENIA GRY
+You listen with	Słuchasz przez
+The game sets its stereo sound for it.	Gra dopasowuje do tego dźwięk stereo.
+Speakers	Głośniki
+Headphones	Słuchawki
+Hold B to	Przytrzymaj B, aby
+Without B, you do the other one. These two are kept when you save in the game.	Bez B jest odwrotnie. Oba ustawienia zostają, gdy zapiszesz grę.
+Walk	Chodzić
+First steps	Pierwsze kroki
+Duels	Pojedynki
+Elements	Żywioły
+Learning	Nauka
+Nice play bonus	Premia za dobrą grę
+Tips 1	Porady 1
+Tips 2	Porady 2
+Match 1	Mecz 1
+Match 2	Mecz 2
+Match 3	Mecz 3
+Blocks	Bloki
+Tips	Porady
+Recovery	Odpoczynek
+Multiplayer	Gra wieloosobowa
+Downloads	Pobieranie
+Recruiting	Rekrutacja
+Transfers	Transfery
+Connections	Znajomości
+Passing on	Przekazywanie
+Training	Trening
+Inabikari centre	Centrum Inabikari
+Osaka centre	Centrum w Osace
+Glossary 1	Słownik 1
+Glossary 2	Słownik 2
+The elements	Żywioły
+Every player and every technique has an element. Each one beats the next:	Każdy zawodnik i każda technika ma żywioł. Każdy pokonuje następny:
+Help	Pomoc
+System	System
+The story has not explained this yet.	Fabuła jeszcze tego nie wyjaśniła.
+Next page	Następna strona
+The last save cannot be read.	Nie można odczytać ostatniego zapisu.
+Your name	Twoje imię
+Team name	Nazwa drużyny
+On your save and in multiplayer	W twoim zapisie i w grze wieloosobowej
+In multiplayer	W grze wieloosobowej
+The game does not accept this name.	Gra nie przyjmuje tego imienia.
+Type it on your keyboard.	Wpisz je na klawiaturze.
+Confirm	Zatwierdź
+Capitals	Wielkie litery
+Level %d	Poziom %d
+At their best	W najlepszym wydaniu
+up to +%d	do +%d
+This stat cannot go any higher.	Ta statystyka nie może już wzrosnąć.
+Hard training: dearer, it gives more.	Ciężki trening: choć kosztowniejszy, przynosi większe korzyści.
+Train	Trenuj
+Train %s's %s for %d?	Trenować %s's %s za %d?
+Gallery	Galeria
+Videos	Filmy
+%d h %02d of play	%d h %02d gry
+In the team	W zespole
+Recruitment	Rekrutacja
+Nobody was found.	Nikogo nie znaleziono.
+Recruit	Rekrutuj
+Find others	Znajdź innych
+Change the search	Zmień kryteria wyszukiwania
+Already in the team	Już w drużynie
+Recruit %s for %d?	Rekrutować %s za %d?
+Find other players? These ones will no longer be on the list.	Szukasz innych graczy? Ci już nie będą na liście.
+Unknown player	Nieznany gracz
+The way is open	Droga jest otwarta
+The way is closed	Droga jest zamknięta
+Recruit the players that lead here first.	Najpierw rekrutuj graczy, którzy są tutaj liderami.
+In your club	W twoim klubie
+Has left the club, and can come back.	Opuścił klub, ale może do niego wrócić.
+%d friendship points	%d punkty przyjaźni
+Is already on the way.	Już jest w drodze.
+Not enough friendship points.	Za mało punktów przyjaźni.
+Relations	Relacje
+Can join now: %d	Może teraz dołączyć: %d
+Recruit %s for %d friendship points?	Rekrutować %s za %d punktów przyjaźni?
+Closer	Bliżej
+The whole tree	Całe drzewo
+Is ready to join the club.	Jest gotowy, by dołączyć do klubu.
+End of normal time	Koniec normalnego czasu
+Half-time of extra time	Koniec 1 połowy dodatkowego czasu
+Tokyo	Tokio
+Nara	Nara
+Hokkaido	Hokkaido
+Kyoto	Kioto
+Ehime	Ehime
+Osaka	Osaka
+Fukuoka	Fukuoka
+Okinawa	Okinawa
+Mount Fuji	Góra Fuji
+Map of Japan	Mapa Japonii
+Inazuma Caravan	Karawan Inazumy
+Tower	Wieża
+Riverbank	Nadrzecze
+Shopping street	Ulica sklepowa
+Residential area	Obszar mieszkalny
+Station	Stacja
+Hospital	Szpital
+Deerfield Park	Park Pola Jeleni
+Northern Peak	Północny Szczyt
+Holy cloister	Święty cloister
+Docks	Doki
+Research complex	Kompleks badawczy
+Fuji Forest	Las Fuji
+Town	Miasto
+Map of the town	Mapa miasta
+Stay here	Zostań tutaj
+Go there	Idź tam
+Alpine	Alpine
+Choose where to dive	Wybierz miejsce nurkowania
+Choose where to shoot	Wybierz gdzie strzelić
+Choose the order of the shooters.	Wybierz kolejność strzelców.
+The first five	Pierwsza piątka
+If the scores are still level	Jeśli wynik nadal jest remisowy
+Start the shoot-out	Rozpocznij rzuty karne
+The team's crest	Herb drużyny
+Team's name	Nazwa drużyny
+Use this name and this crest?	Użyć tej nazwy i tego herbu?
+Video %d	Wideo %d
+You will see it in the story.	Zobaczysz to w tej historii.
+Places	Miejsca
+Matches	Mecze
+Scenes	Sceny
+Music	Muzyka
+At the end of the story	Na końcu fabuły
+Listen	Słuchaj
+Watch	Zobacz
+In your save	W twoim zapisie
+Bonus	Bonus
+Nintendo Wi-Fi gifts	Prezenty Nintendo Wi-Fi
+%d items in the shops	%d przedmioty w sklepach
+%d players to look for	%d graczy do szukania
+And %d others	I %d inne
+The other version's team	Drużyna innej wersji
+A mighty team will wait on the pitch of the Royal Academy, until you beat it.	Na boisku Akademii Królewskiej czeka na ciebie potężna drużyna dopóki jej nie pokonasz.
+Add and save	Dodaj i zapisz
+Technique	Technika
+Physique	Fizyka
+Mystery	Tajemnica
+Multiplayer team %d	Drużyna w trybie wieloosobowym %d
+Friendly matches won	Wygrane mecze towarzyskie
+Not met yet	Jeszcze nie spełnione
+Nobody has asked you for a friendly match yet.	Nikt jeszcze nie zaproponował ci rozegrania meczu towarzyskiego.
+Beaten: %d of %d	Pokonani: %d z %d
+Solo	Solo
+Copy the solo team	Skopiuj drużynę solową
+Quality	Jakość
+Clever	Sprytny
+Physical	Wysportowany
+Skilful	Zręczny
+Any name	Dowolne imię
+By relations	Według relacji
+Place	Miejsce
+None for now	Na razie brak
+Transfers: from which team?	Transfery: z której drużyny?
+Who are you looking for?	Kogo szukasz?
+Team level: %d	Poziom drużyny: %d
+Look for players who were in this team: %s?	Poszukać zawodników, którzy grali w tej drużynie: %s?
+Enough of them are with you already	Wystarczająco wielu z nich już jest z tobą
+Nobody is left to find in this team	W tej drużynie nie ma już nikogo, kogo można by znaleźć
+Search for anybody	Wyszukaj dowolną osobę
+Clear	Wyczyść
+Free place	Wolne miejsce
+New member	Nowy członek
+Your club	Twój klub
+The club is full: choose who leaves	Klub jest pełny: wybierz, kto odejdzie
+Cannot leave the club	Nie można opuścić klubu
+Plays in your team	Gra w twojej drużynie
+In the reserve	W rezerwie
+There is room in the club: nobody has to leave.	W klubie jest miejsce: nikt nie musi go opuszczać.
+Add to the club	Dodaj do klubu
+Refuse	Odmów
+Cannot be passed on	Nie można tego przekazać dalej
+Nothing learned	Niczego się nie nauczył
+Will be forgotten	Zostanie zapomniane
+Gives	Daje
+Receives	Otrzymuje
+First, who gives the technique	Po pierwsze, kto przekazuje tę technikę
+Choose who receives it	Wybierz, kto ma ją otrzymać
+Seems too weak to use it	Wydaje się zbyt słaby, żeby z tego korzystać
+This player has no technique to pass on.	Ten zawodnik nie ma żadnych technik, którymi mógłby się podzielić.
+Teach %s to %s for %d points? They will forget %s.	Nauczyć %s do %s za %d punktów? Zapomni o tym %s.
+Teach %s to %s for %d points? Nauczyć %s do %s za %d punktów?	
+Original	Oryginał
+With you and in challenges	Z tobą i w wyzwaniach
+The rest of the team	Reszta drużyny
+Nobody in the reserve.	Nie ma nikogo w rezerwie
+Missed!	Pudło!
+Direct!	Blisko!
+In force!	Prawomocne!
+Nice!	Nieźle!
+Level up!	Poziom +!
+Run away	Uciekaj
+Challenge won!	Wyzwanie wygrane!
+Challenge lost	Wyzwanie przegrane
+Only the team's players swap here.	W tym przypadku zmieniają się tylko zawodnicy drużyny.
+Game font	Czcionka gry
+Choose where to send the ball	Wybierz, dokąd chcesz posłać piłkę
+Original: the game's own letters, pixel for pixel as on the DS. Modern: another font, not the game's, sharp at your screen's resolution.	Oryginał: czcionka z samej gry, piksel po pikselu, tak jak na DS. Nowoczesna: inna czcionka, nie ta z gry, wyostrzona do rozdzielczości ekranu.
+Modern	Nowoczesna
+Edges	Krawędzie
+Edges, stronger	Krawędzie, mocniej
+Textures	Tekstury
+Edges and textures	Krawędzie i tekstury
+Edges, stronger, and textures	Krawędzie, mocniej, i tekstury
+Edges softens the jagged outlines, Textures the pixels of the faces, shirts and grounds.	Krawędzie wygładza poszarpane kontury, Tekstury piksele twarzy, koszulek i boisk.
+The edges need Direct3D 12 or Vulkan (Renderer, below).	Krawędzie wymagają Direct3D 12 lub Vulkan (Renderer, niżej).
+The textures need a 3D resolution above DS original.	Tekstury wymagają rozdzielczości 3D wyższej niż oryginalna DS.
+3D smoothing	Wygładzanie 3D
+Pictures per second	Obrazy na sekundę
+Smooth	Płynnie
+30 at most	Najwyżej 30
+Turn the sound back on	Włącz dźwięk z powrotem
+Music and effects	Muzyka i efekty
+DS: the console's sound chip. High quality: the port plays the same notes itself; voices and videos stay the same.	DS: układ dźwiękowy konsoli. Wysoka jakość: port sam gra te same nuty; głosy i filmy się nie zmieniają.
+High quality (test)	Wysoka jakość (test)
+High quality with reverb (test)	Wysoka jakość z pogłosem (test)
+Play with the buttons	Gra przyciskami
+On: the buttons do what the stylus does, matches included (move, pass, shoot). Off: as on the DS, a match is played with the stylus or the mouse.	Wł.: przyciski robią to, co rysik, także w meczach (bieg, podanie, strzał). Wył.: jak na DS, mecz rozgrywa się rysikiem lub myszą.
+QUICK SAVES	SZYBKIE ZAPISY
+SCREEN AND PICTURES	EKRAN I OBRAZY
+EXTRAS	DODATKI
+ACHIEVEMENTS UNLOCKED	ODBLOKOWANO OSIĄGNIĘCIA
+%d achievements, listed in the pause menu	Osiągnięcia: %d, lista w menu pauzy
+Camera zoom	Zbliżenie kamery
+Pulls the camera back in the towns to show more of the place. 100 is the game's own view. Seen once this menu is closed.	Oddala kamerę w miastach, aby pokazać więcej miejsca; 100 to widok z gry. Widać to po zamknięciu tego menu.
+Second window	Drugie okno
+Opens the top screen in a separate window you can move to another monitor; closing it goes back to one window.	Otwiera górny ekran w osobnym oknie, które można przenieść na inny monitor; zamknięcie tego okna powoduje powrót do trybu jednego okna.
+Smooth: the 3D follows your screen (60, 120, 144 Hz) instead of moving 30 times a second. Unlimited: as many pictures as your PC makes, which works harder. 30 at most: for tools such as Lossless Scaling.	Płynne: obraz 3D dostosowuje się do częstotliwości odświeżania ekranu (60, 120, 144 Hz), zamiast poruszać się 30 razy na sekundę. Nieograniczone: tyle klatek, ile wygeneruje komputer, co powoduje większe obciążenie urządzenia. Maksymalnie 30: dla narzędzi takich jak skalowanie bezstratne.
+Unlimited	Nieograniczone
+Orders	Rozkazy
+Path	Rysuj
+Match with the buttons	Mecz z użyciem przycisków
+New: our player is picked and stops by himself, a white arrow shows who gets the pass, and L stops the match to draw the runs. Before: the older way.	Nowy: nasz zawodnik jest wybierany i zatrzymuje się sam, biała strzałka pokazuje, kto dostanie podanie, a L zatrzymuje mecz, by narysować biegi. Poprzedni: dawny sposób.
+New (trial)	Nowy (próba)
+Your save could not be written: the disk may be full. Make room and keep the game open, it tries again by itself.	Nie udało się zapisać pliku zapisu: dysk może być pełny. Zwolnij miejsce i nie zamykaj gry, spróbuje ponownie sama.
+Your save is written now.	Zapis gry został już zapisany na dysku.
+Close the game? Your last save could not be written: it will be lost.	Zamknąć grę? Ostatniego zapisu nie udało się zapisać na dysku: zostanie utracony.
+Go back to the title screen? Your last save could not be written: it will be lost.	Wrócić do ekranu tytułowego? Ostatniego zapisu nie udało się zapisać na dysku: zostanie utracony.
+Theme	Motyw
+The look of the launcher, of this menu and of the modern menus.	Wygląd launchera, tego menu oraz nowoczesnego menu.
+Game menus	Menu gry
+Modern menus	Nowoczesne menu
+DS original: the console's own screens. Modern: the menu, Players and Items on large pages, in your theme. The other screens stay the DS's.	Oryginał DS: ekrany właściwe dla konsoli. Nowoczesny: menu, sekcje Gracze i Przedmioty na dużych stronach, w wybranym motywie. Pozostałe ekrany pozostają takie same jak w DS.
+Time of day	Pora dnia
+Outdoors and in the matches, from 3D resolution ×2 on. Seen once this menu is closed.	Na zewnątrz i podczas meczy, od rozdzielczości 3D ×2 w górę. Widoczne po zamknięciu tego menu.
+Your PC's clock	Zegar komputera
+Evening	Wieczór
+Night	Noc
+Weather	Pogoda
+Snow	Śnieg
+Rain	Deszcz
+Marks on the pitch	Oznaczenia na boisku
+The special techniques burn, freeze or tear the pitch for half a minute, from 3D resolution ×2 on. The match does not change.	Specjalne ruchy powodują spalenie, zamrożenie lub rozerwanie boiska na pół minuty, począwszy od rozdzielczości 3D ×2. Mecz pozostaje bez zmian.
+Show the FPS	Pokaż FPS
+The pictures per second, in the top left corner while you play.	Liczba klatek na sekundę wyświetlana w lewym górnym rogu podczas gry.
+The train could not leave. Your game goes on here.	Pociąg nie mógł odjechać. Twoja gra toczy się dalej.
+Who comes with you?	Kto idzie z tobą?
+They play at the level of your team there, and go home when you take the train back.	Tam grają na poziomie twojej drużyny, a kiedy wracasz pociągiem, wracają do domu.
+All aboard!	Wszyscy na pokład!
+Arriving at the station	Przyjazd na stację
+Your game is being saved before the train leaves.	Twoja gra zostanie zapisana przed odjazdem pociągu.
+ is not in the mod	nie ma tego w modzie
+ is larger than 16 MiB	jest większy niż 16 MiB
+ is outside files/, data/, overlays/, hd/ and music/ (ignored)	znajduje się poza files/, data/, overlays/, hd/ i music/ (jest pomijany)
+Strong	Silny
+Softens the jagged edges of the 3D; Strong does it best and asks the most of the graphics card.	Wygładza postrzępione krawędzie obrazu 3D; opcja Silny radzi sobie z tym najlepiej, ale wymaga największego obciążenia karty graficznej.
+Softens the jagged edges of the 3D.	Wygładza postrzępione krawędzie obrazu 3D.
+Edge smoothing	Wygładzanie krawędzi
+Texture smoothing	Wygładzanie tekstur
+Needs a 3D resolution above DS original.	Wymaga rozdzielczości 3D wyższej niż w oryginalnej wersji na DS.
+Blends the pixels of the faces, shirts and grounds of the 3D instead of showing them.	Zamiast wyświetlać piksele twarzy, koszulek i tła w modelu 3D, łączy je ze sobą.
+HD textures	Tekstury HD
+Leaves out the menus and icons of the screen that shows 3D while the graphics card draws it.	Ukrywa menu i ikony na ekranie wyświetlającym obraz 3D w trakcie renderowania przez kartę graficzną.
+Draws the pictures and textures again with smooth outlines. They are guessed: small faces change.	Ponownie rysuje obrazy i tekstury z gładkimi konturami. Są one generowane losowo: małe twarze się zmieniają.
+Screen filter	Filtr ekranu
+Not used while HD textures is on.	Nie jest używane, gdy włączona jest opcja tekstur HD.
+Pixels shows the DS's own, DS grid adds the lines of its screen.	Opcja Piksele wyświetla same piksele konsoli DS, natomiast opcja Siatka DS dodaje linie ekranu tej konsoli.
+Pixels	Piksele
+DS grid	Siatka DS
+The top and bottom screens trade places (F4 during the game).	Górny i dolny ekran zamieniają się miejscami (klawisz F4 w trakcie gry).
+A day in 24 minutes	Jeden dzień w 24 minutach
+Changing	Zmiana
+Storm	Burza
+Fog	Mgła
+Petals	Płatki
+Lighting	Oświetlenie
+Soft shadows where things touch, and the sun on the walls outdoors. From 3D resolution ×2 on. Seen once this menu is closed.	Delikatne cienie w miejscach styku przedmiotów oraz promienie słońca na ścianach na zewnątrz. Od rozdzielczości 3D ×2. Widoczne po zamknięciu tego menu.
+Soft shadows	Delikatne cienie
+Shadows and sun	Cienie i słońce
+Unlimited: the 3D moves as smoothly as your PC can, which works harder. 30 at most: for tools such as Lossless Scaling.	Nieograniczone: grafika 3D działa tak płynnie, jak tylko pozwala na to komputer, który musi włożyć w to więcej wysiłku. Maksymalnie 30: w przypadku narzędzi takich jak skalowanie bezstratne.
+Original: the game's own letters, pixel for pixel as on the DS. Barlow: this menu's font, sharp at your screen's resolution.	Oryginał: czcionki z samej gry, piksel po pikselu, tak jak na DS. Barlow: czcionka tego menu, wyraźna w rozdzielczości twojego ekranu.
+The look of the launcher and of this menu.	Wygląd launchera oraz tego menu.
+The menu of the game itself.	Menu samej gry.
+In the towns: under 100 shows more of the place, over 100 comes closer. 100 is the game's own view. Seen once this menu is closed.	W miastach: wartość poniżej 100 pokazuje szerszy widok, powyżej 100 bardziej zbliżony. 100 to widok domyślny w grze. Widoczny po zamknięciu tego menu.
+Without B, you do the other one. The game's own setting, the same as in its menu.	Bez klawisza B wykonujesz inną czynność. Jest to ustawienie gry, takie samo jak w jej menu.
+The game's own setting, the same as in its menu. Kept when you save in the game.	Własne ustawienia gry, takie same jak w menu. Są zachowywane po zapisaniu stanu gry.
+Hold the rewind key to go back in time, by as much as this; uses a little processor and memory.	Przytrzymaj klawisz przewijania do tyłu, aby cofnąć się w czasie o tyle; zużywa to trochę mocy procesora i pamięci.
+Outdoors and in the matches. Default: the game's own hour, nothing changes. Dynamic: a whole day goes by in 24 minutes. Needs 3D resolution ×2, seen once this menu is closed.	Na zewnątrz i podczas meczów. Domyślny: czas w grze pozostaje bez zmian. Dynamiczny: cały dzień mija w ciągu 24 minut. Wymaga podwojenia rozdzielczości 3D; efekt widoczny po zamknięciu tego menu.
+Default	Domyślny
+Dynamic	Dynamiczny
+Sunset	Zachód słońca
+Outdoors and in the matches. Default: the game's own weather, nothing changes. Dynamic: another one every ten minutes. Needs 3D resolution ×2, seen once this menu is closed.	Na zewnątrz i podczas meczów. Domyślny: pogoda z gry, nic się nie zmienia. Dynamiczny: zmiana co dziesięć minut. Wymaga podwojenia rozdzielczości 3D; widoczne po zamknięciu tego menu.
+Follow the season	Śledź sezon
+For the dynamic weather: snow in winter only, cherry blossom in spring only. Off: all of them, all year.	W przypadku zmiennej pogody: śnieg występuje wyłącznie zimą, a kwitnące wiśnie wyłącznie wiosną. Nie występują: żadne z nich, przez cały rok.
+Cherry blossom	Kwiaty wiśni
+Needs rewind (Game page)	Trzeba przewinąć do tyłu (Strona gry)
+Not in this game yet.	Nie jeszcze w tej grze.
+Frame rate limit	Ograniczenie liczby klatek na sekundę
+APPEARANCE	WYGLĄD
+QUALITY	JAKOŚĆ
+SMOOTHNESS	GŁADKOŚĆ
+WINDOW	OKNO
+Off: the game is in a window. F11 switches during the game.	Wyłączone: gra jest uruchomiona w trybie okienkowym. Klawisz F11 pozwala przełączać tryb podczas gry.
+Main volume	Ogólna głośność
+Sound effects	Efekty dźwiękowe
+Audio output	Wyjście audio
+Sound quality	Jakość dźwięku
+High quality	Wysoka jakość
+MOVEMENT	RUCH
+KEYS	KLAWISZE
+Keep the place of the keys	Zadbaj o to, by klawisze były na swoim miejscu
+MENUS	MENU
+COLOURS AND FLASHES	KOLORY I BŁYSKI
+ATMOSPHERE	ATMOSFERA
+Time of day	Pora dnia
+MATCH	MECZ
+COMFORT	KOMFORT
+LANGUAGE	JĘZYK
+Menu language	Język menu
+Also at the top of every page.	Również u góry każdej strony.
+Game language	Język gry
+The cartridge's	Kartridże
+Seconds; the replay needs rewind (Game page).	Sekundy; trzeba przewinąć do tyłu powtórkę (Strona gry).
+Game	Gra
+Accessibility	Dostępność
+Matches, comfort and language	Mecze, komfort i język
+Menus, colours and keys	Menu, kolory i klawisze
+Runs the game several times faster while held (the speed is on the Game page).	Podczas przytrzymania przycisku gra toczy się kilkakrotnie szybciej (prędkość podano na Stronie gry).
+Music volume	Głośność muzyki	
